@@ -1,0 +1,35 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/CameraDetectionBalls.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/Ball2DInfo.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef interface::msg::Ball2DInfo interface__msg__Ball2DInfo;
+    typedef interface__msg__Ball2DInfo interface__msg__Ball2DInfo__64[64];
+    struct CameraDetectionBalls {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "camera id 0:left, 1:right")
+      int32 camera_id;
+
+      @verbatim (language="comment", text=
+        "time stamp for 64bit" "\n"
+        "picture frame num since the first picture")
+      int64 time_stamp;
+
+      uint32 frame_num;
+
+      @verbatim (language="comment", text=
+        "ball num in this picture")
+      uint32 ball_num;
+
+      @verbatim (language="comment", text=
+        "balls")
+      interface__msg__Ball2DInfo__64 balls;
+    };
+  };
+};

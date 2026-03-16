@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/GraspPose.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+
+module interface {
+  module msg {
+    typedef double double__9[9];
+    @verbatim (language="comment", text=
+      "抓取中心点位置")
+    struct GraspPose {
+      geometry_msgs::msg::Point center;
+
+      @verbatim (language="comment", text=
+        "旋转矩阵(3x3以行优先展开为一维数组)")
+      double__9 rotation;
+
+      @verbatim (language="comment", text=
+        "夹爪宽度")
+      double width;
+
+      @verbatim (language="comment", text=
+        "抓取深度")
+      double depth;
+
+      @verbatim (language="comment", text=
+        "抓取质量评分")
+      double score;
+    };
+  };
+};

@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/Ball2DInfo.msg
+// generated code does not contain a copyright notice
+
+
+module interface {
+  module msg {
+    struct Ball2DInfo {
+      int32 camera_id;
+
+      uint32 id;
+
+      uint32 type;
+
+      float score;
+
+      float x;
+
+      float y;
+
+      float w;
+
+      float h;
+    };
+  };
+};

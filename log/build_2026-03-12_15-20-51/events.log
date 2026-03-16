@@ -1,0 +1,127 @@
+[0.000000] (-) TimerEvent: {}
+[0.000264] (-) JobUnselected: {'identifier': 'interface'}
+[0.000308] (-) JobUnselected: {'identifier': 'tennis_interfaces'}
+[0.000341] (-) JobUnselected: {'identifier': 'vrpn_mocap'}
+[0.000357] (tennis_truth_bridge) JobQueued: {'identifier': 'tennis_truth_bridge', 'dependencies': OrderedDict([('interface', '/home/sti/chingmu_ws/install/interface')])}
+[0.000374] (tennis_truth_bridge) JobStarted: {'identifier': 'tennis_truth_bridge'}
+[0.009270] (tennis_truth_bridge) JobProgress: {'identifier': 'tennis_truth_bridge', 'progress': 'cmake'}
+[0.009672] (tennis_truth_bridge) JobProgress: {'identifier': 'tennis_truth_bridge', 'progress': 'build'}
+[0.010181] (tennis_truth_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sti/chingmu_ws/build/tennis_truth_bridge', '--', '-j24', '-l24'], 'cwd': '/home/sti/chingmu_ws/build/tennis_truth_bridge', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/sti'), ('CURSOR_EXTENSION_HOST_ROLE', 'agent-exec'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"zh-cn","availableLanguages":{}}'), ('CI', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-d3cc6f38-2.6.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('CURSOR_WORKSPACE_LABEL', 'chingmu_ws'), ('MANAGERPID', '2645'), ('SYSTEMD_EXEC_PID', '2812'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5282'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:13672'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/.local/bin:/home/sti/.local/bin:/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2782,unix/sti:/tmp/.ICE-unix/2782'), ('INVOCATION_ID', 'c75703535cda46488b13b7278ffebe3a'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host (agent-exec) chingmu_ws [1-3]'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.16YYL3'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', 'b678fff1081a4edeb3b8af7538728bde'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/tennis_truth_bridge'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/sti/.config/Cursor/CachedData/68fbec5aed9da587d1c6a64172792f505bafa250'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('_ZO_DOCTOR', '0'), ('VSCODE_PID', '5282'), ('CMAKE_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface')]), 'shell': False}
+[0.050746] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.100027] (-) TimerEvent: {}
+[0.133795] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.155977] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.157437] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.161207] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.166734] (tennis_truth_bridge) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.173599] (tennis_truth_bridge) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.195550] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.196637] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.200099] (-) TimerEvent: {}
+[0.208835] (tennis_truth_bridge) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.243844] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.250834] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found interface: 0.0.0 (/home/sti/chingmu_ws/install/interface/share/interface/cmake)\n'}
+[0.282251] (tennis_truth_bridge) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.300187] (-) TimerEvent: {}
+[0.317392] (tennis_truth_bridge) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.324856] (tennis_truth_bridge) StdoutLine: {'line': b'-- Generating done\n'}
+[0.327148] (tennis_truth_bridge) StdoutLine: {'line': b'-- Build files have been written to: /home/sti/chingmu_ws/build/tennis_truth_bridge\n'}
+[0.347830] (tennis_truth_bridge) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target mocap_to_ball_predictions_node\n'}
+[0.351686] (tennis_truth_bridge) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/fake_mocap_source_node.dir/src/fake_mocap_source_node.cpp.o\n'}
+[0.368464] (tennis_truth_bridge) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/mocap_to_ball_predictions_node.dir/src/mocap_to_ball_predictions_node.cpp.o\n'}
+[0.400311] (-) TimerEvent: {}
+[0.500674] (-) TimerEvent: {}
+[0.600843] (-) TimerEvent: {}
+[0.701019] (-) TimerEvent: {}
+[0.801253] (-) TimerEvent: {}
+[0.901521] (-) TimerEvent: {}
+[1.001670] (-) TimerEvent: {}
+[1.101820] (-) TimerEvent: {}
+[1.202002] (-) TimerEvent: {}
+[1.302245] (-) TimerEvent: {}
+[1.402500] (-) TimerEvent: {}
+[1.502648] (-) TimerEvent: {}
+[1.602798] (-) TimerEvent: {}
+[1.703034] (-) TimerEvent: {}
+[1.803266] (-) TimerEvent: {}
+[1.903507] (-) TimerEvent: {}
+[2.003780] (-) TimerEvent: {}
+[2.104174] (-) TimerEvent: {}
+[2.204455] (-) TimerEvent: {}
+[2.304627] (-) TimerEvent: {}
+[2.404766] (-) TimerEvent: {}
+[2.501609] (tennis_truth_bridge) StdoutLine: {'line': b'[ 75%] Linking CXX executable fake_mocap_source_node\n'}
+[2.504968] (-) TimerEvent: {}
+[2.605118] (-) TimerEvent: {}
+[2.630292] (tennis_truth_bridge) StdoutLine: {'line': b'[ 75%] Built target fake_mocap_source_node\n'}
+[2.705301] (-) TimerEvent: {}
+[2.805556] (-) TimerEvent: {}
+[2.905713] (-) TimerEvent: {}
+[3.005888] (-) TimerEvent: {}
+[3.106120] (-) TimerEvent: {}
+[3.206387] (-) TimerEvent: {}
+[3.306541] (-) TimerEvent: {}
+[3.406699] (-) TimerEvent: {}
+[3.506860] (-) TimerEvent: {}
+[3.607030] (-) TimerEvent: {}
+[3.707215] (-) TimerEvent: {}
+[3.807386] (-) TimerEvent: {}
+[3.907575] (-) TimerEvent: {}
+[4.007734] (-) TimerEvent: {}
+[4.107904] (-) TimerEvent: {}
+[4.208079] (-) TimerEvent: {}
+[4.308307] (-) TimerEvent: {}
+[4.408561] (-) TimerEvent: {}
+[4.508708] (-) TimerEvent: {}
+[4.608881] (-) TimerEvent: {}
+[4.709068] (-) TimerEvent: {}
+[4.809255] (-) TimerEvent: {}
+[4.909501] (-) TimerEvent: {}
+[5.009655] (-) TimerEvent: {}
+[5.109792] (-) TimerEvent: {}
+[5.209930] (-) TimerEvent: {}
+[5.310220] (-) TimerEvent: {}
+[5.410496] (-) TimerEvent: {}
+[5.510657] (-) TimerEvent: {}
+[5.610845] (-) TimerEvent: {}
+[5.710984] (-) TimerEvent: {}
+[5.811164] (-) TimerEvent: {}
+[5.911348] (-) TimerEvent: {}
+[6.011568] (-) TimerEvent: {}
+[6.111725] (-) TimerEvent: {}
+[6.211937] (-) TimerEvent: {}
+[6.312140] (-) TimerEvent: {}
+[6.325250] (tennis_truth_bridge) StdoutLine: {'line': b'[100%] Linking CXX executable mocap_to_ball_predictions_node\n'}
+[6.412318] (-) TimerEvent: {}
+[6.512478] (-) TimerEvent: {}
+[6.612635] (-) TimerEvent: {}
+[6.625037] (tennis_truth_bridge) StdoutLine: {'line': b'[100%] Built target mocap_to_ball_predictions_node\n'}
+[6.633227] (tennis_truth_bridge) CommandEnded: {'returncode': 0}
+[6.633882] (tennis_truth_bridge) JobProgress: {'identifier': 'tennis_truth_bridge', 'progress': 'install'}
+[6.638796] (tennis_truth_bridge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sti/chingmu_ws/build/tennis_truth_bridge'], 'cwd': '/home/sti/chingmu_ws/build/tennis_truth_bridge', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/sti'), ('CURSOR_EXTENSION_HOST_ROLE', 'agent-exec'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"zh-cn","availableLanguages":{}}'), ('CI', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-d3cc6f38-2.6.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('CURSOR_WORKSPACE_LABEL', 'chingmu_ws'), ('MANAGERPID', '2645'), ('SYSTEMD_EXEC_PID', '2812'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5282'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:13672'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/.local/bin:/home/sti/.local/bin:/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2782,unix/sti:/tmp/.ICE-unix/2782'), ('INVOCATION_ID', 'c75703535cda46488b13b7278ffebe3a'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host (agent-exec) chingmu_ws [1-3]'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.16YYL3'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', 'b678fff1081a4edeb3b8af7538728bde'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/tennis_truth_bridge'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/sti/.config/Cursor/CachedData/68fbec5aed9da587d1c6a64172792f505bafa250'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('_ZO_DOCTOR', '0'), ('VSCODE_PID', '5282'), ('CMAKE_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface')]), 'shell': False}
+[6.642454] (tennis_truth_bridge) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.642967] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node\n'}
+[6.645565] (tennis_truth_bridge) StdoutLine: {'line': b'-- Set runtime path of "/home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node" to ""\n'}
+[6.645605] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/fake_mocap_source_node\n'}
+[6.646165] (tennis_truth_bridge) StdoutLine: {'line': b'-- Set runtime path of "/home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/fake_mocap_source_node" to ""\n'}
+[6.646202] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch\n'}
+[6.646276] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch/fake_mocap_and_bridge.launch.yaml\n'}
+[6.646319] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch/mocap_to_ball_predictions.launch.yaml\n'}
+[6.646362] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/package_run_dependencies/tennis_truth_bridge\n'}
+[6.646417] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/parent_prefix_path/tennis_truth_bridge\n'}
+[6.646442] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.sh\n'}
+[6.646462] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.dsv\n'}
+[6.646578] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.sh\n'}
+[6.646600] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.dsv\n'}
+[6.646659] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.bash\n'}
+[6.646680] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.sh\n'}
+[6.646700] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.zsh\n'}
+[6.646719] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.dsv\n'}
+[6.646798] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.dsv\n'}
+[6.647123] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/packages/tennis_truth_bridge\n'}
+[6.647172] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig.cmake\n'}
+[6.647212] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig-version.cmake\n'}
+[6.647232] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.xml\n'}
+[6.647993] (tennis_truth_bridge) CommandEnded: {'returncode': 0}
+[6.666047] (tennis_truth_bridge) JobEnded: {'identifier': 'tennis_truth_bridge', 'rc': 0}
+[6.666244] (-) EventReactorShutdown: {}

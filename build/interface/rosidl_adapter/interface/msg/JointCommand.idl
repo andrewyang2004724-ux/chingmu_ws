@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/JointCommand.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "JointCommand.msg")
+    struct JointCommand {
+      std_msgs::msg::Header header;
+
+      sequence<double> angular_positions;
+
+      sequence<double> angular_velocities;
+
+      sequence<double> angular_accelerations;
+
+      sequence<double> angular_torques;
+
+      double duration;
+
+      double timestep;
+    };
+  };
+};

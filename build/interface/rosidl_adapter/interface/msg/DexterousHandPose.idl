@@ -1,0 +1,64 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/DexterousHandPose.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "DexterousHandPose.msg" "\n"
+      "For Case 47 & 44")
+    struct DexterousHandPose {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "拇指位置")
+      float thumb;
+
+      @verbatim (language="comment", text=
+        "食指位置")
+      float index;
+
+      @verbatim (language="comment", text=
+        "中指位置")
+      float middle;
+
+      @verbatim (language="comment", text=
+        "无名指位置")
+      float ring;
+
+      @verbatim (language="comment", text=
+        "小指位置")
+      float little;
+
+      @verbatim (language="comment", text=
+        "拇指摆动位置")
+      float thumbyaw;
+
+      @verbatim (language="comment", text=
+        "拇指俯仰位置")
+      float thumbpitch;
+
+      @verbatim (language="comment", text=
+        "食指摆动位置")
+      float indexyaw;
+
+      @verbatim (language="comment", text=
+        "三指联动位置")
+      float trifinger;
+
+      @verbatim (language="comment", text=
+        "拇指弯曲位置")
+      float thumbroll;
+
+      @verbatim (language="comment", text=
+        "食指弯曲位置")
+      float indexroll;
+
+      @verbatim (language="comment", text=
+        "中指弯曲位置")
+      float middleroll;
+    };
+  };
+};

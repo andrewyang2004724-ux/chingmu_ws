@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_typesupport_fastrtps_c/interface/msg/detail/dexterous_hand_pose__rosidl_typesupport_fastrtps_c.h

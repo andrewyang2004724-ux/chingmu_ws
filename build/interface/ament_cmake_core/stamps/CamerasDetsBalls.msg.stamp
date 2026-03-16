@@ -1,0 +1,3 @@
+std_msgs/Header header
+float64 time_stamp
+CameraDetectionBalls[2] all_camera_balls

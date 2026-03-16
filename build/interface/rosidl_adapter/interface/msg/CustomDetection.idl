@@ -1,0 +1,35 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/CustomDetection.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/Bounding2D.idl"
+#include "interface/msg/GraspPose.idl"
+#include "sensor_msgs/msg/PointCloud2.idl"
+#include "std_msgs/msg/Header.idl"
+#include "vision_msgs/msg/Detection3D.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "CustomDetection.msg")
+    struct CustomDetection {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "3d bbox")
+      vision_msgs::msg::Detection3D detection3d;
+
+      @verbatim (language="comment", text=
+        "3d instance's pointcloud")
+      sensor_msgs::msg::PointCloud2 source_cloud;
+
+      @verbatim (language="comment", text=
+        "2d bbox")
+      interface::msg::Bounding2D bbox2d;
+
+      @verbatim (language="comment", text=
+        "grasp poses")
+      sequence<interface::msg::GraspPose> grasp_poses;
+    };
+  };
+};

@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_py/interface/msg/_task_define_s.c

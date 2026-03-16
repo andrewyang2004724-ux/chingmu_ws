@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_c/interface/msg/detail/ball_predictions_info__struct.h

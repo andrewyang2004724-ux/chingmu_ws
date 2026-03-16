@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/GroundBallDetection.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "interface/msg/Ball2DInfo.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "单个球的检测信息" "\n"
+      "--- 3D 信息（Robot系下的坐标） ---")
+    struct GroundBallDetection {
+      @verbatim (language="comment", text=
+        "球中心点 (x,y,z)")
+      geometry_msgs::msg::Point position;
+
+      geometry_msgs::msg::Point position_ego;
+
+      @verbatim (language="comment", text=
+        "--- 2D 信息（图像坐标系） ---")
+      double timestamp;
+
+      int32 id;
+
+      interface::msg::Ball2DInfo bbox2d;
+    };
+  };
+};

@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/BallTrajectoryPoints.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/Point3DStamped.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef interface::msg::Point3DStamped interface__msg__Point3DStamped;
+    typedef interface__msg__Point3DStamped interface__msg__Point3DStamped__60[60];
+    typedef uint32 uint32__60[60];
+    struct BallTrajectoryPoints {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "按时间戳从小到大排列")
+      interface__msg__Point3DStamped__60 points;
+
+      @verbatim (language="comment", text=
+        "0: 观测点; 1：预测点")
+      uint32__60 point_types;
+
+      @default (value=0)
+      uint32 num_points;
+    };
+  };
+};

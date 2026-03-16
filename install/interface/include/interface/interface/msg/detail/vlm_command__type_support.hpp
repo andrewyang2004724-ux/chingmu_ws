@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_cpp/interface/msg/detail/vlm_command__type_support.hpp

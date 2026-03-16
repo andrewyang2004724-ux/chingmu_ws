@@ -1,0 +1,8 @@
+msg/BallPredictionsInfo.idl
+msg/BallPredictionsInfo.msg
+msg/BallReceivePoint.idl
+msg/BallReceivePoint.msg
+msg/BallTrajectoryPoints.idl
+msg/BallTrajectoryPoints.msg
+msg/Point3DStamped.idl
+msg/Point3DStamped.msg

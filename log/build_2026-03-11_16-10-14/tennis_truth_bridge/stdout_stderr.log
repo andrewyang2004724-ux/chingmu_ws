@@ -1,0 +1,23 @@
+[ 50%] Building CXX object CMakeFiles/mocap_to_ball_predictions_node.dir/src/mocap_to_ball_predictions_node.cpp.o
+[100%] Linking CXX executable mocap_to_ball_predictions_node
+[100%] Built target mocap_to_ball_predictions_node
+-- Install configuration: ""
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node
+-- Set runtime path of "/home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node" to ""
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch/mocap_to_ball_predictions.launch.yaml
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/package_run_dependencies/tennis_truth_bridge
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/parent_prefix_path/tennis_truth_bridge
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.sh
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.sh
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.dsv
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.bash
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.sh
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.zsh
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.dsv
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.dsv
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/packages/tennis_truth_bridge
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig.cmake
+-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig-version.cmake
+-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.xml

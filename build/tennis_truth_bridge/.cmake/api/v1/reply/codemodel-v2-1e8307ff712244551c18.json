@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-893df5d277d67cb8ba97.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "tennis_truth_bridge",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_mocap_source_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_mocap_source_node-0122ceb4a37068a2c0a3.json",
+					"name" : "fake_mocap_source_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mocap_to_ball_predictions_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mocap_to_ball_predictions_node-f8ab95b383f4d4832831.json",
+					"name" : "mocap_to_ball_predictions_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tennis_truth_bridge_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tennis_truth_bridge_uninstall-b58a249bd3a9a8e9bec9.json",
+					"name" : "tennis_truth_bridge_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-1cc19979f71484d346e5.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/sti/chingmu_ws/build/tennis_truth_bridge",
+		"source" : "/home/sti/chingmu_ws/src/tennis_truth_bridge"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

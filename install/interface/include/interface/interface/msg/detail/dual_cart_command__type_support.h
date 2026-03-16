@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_c/interface/msg/detail/dual_cart_command__type_support.h

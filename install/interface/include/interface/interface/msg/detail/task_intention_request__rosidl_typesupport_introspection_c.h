@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_typesupport_introspection_c/interface/msg/detail/task_intention_request__rosidl_typesupport_introspection_c.h

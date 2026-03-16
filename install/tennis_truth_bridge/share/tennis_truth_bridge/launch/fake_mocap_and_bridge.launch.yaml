@@ -1,0 +1,56 @@
+launch:
+  - node:
+      pkg: tennis_truth_bridge
+      exec: fake_mocap_source_node
+      name: fake_mocap_source_node
+      output: screen
+      param:
+        - name: ball_pose_topic
+          value: /ball/pose
+        - name: ball_twist_topic
+          value: /ball/velocity
+        - name: robot_pose_topic
+          value: /robot/pose
+        - name: world_frame_id
+          value: world
+        - name: publish_rate_hz
+          value: 120.0
+        - name: ball_x0
+          value: -3.0
+        - name: ball_y0
+          value: 0.0
+        - name: ball_z0
+          value: 1.0
+        - name: ball_vx
+          value: 4.0
+        - name: ball_vy
+          value: 0.5
+        - name: ball_vz
+          value: 1.5
+        - name: gravity
+          value: 9.81
+        - name: robot_x
+          value: 0.0
+        - name: robot_y
+          value: -2.0
+        - name: robot_yaw_rate
+          value: 0.0
+
+  - node:
+      pkg: tennis_truth_bridge
+      exec: mocap_to_ball_predictions_node
+      name: mocap_to_ball_predictions_node
+      output: screen
+      param:
+        - name: ball_pose_topic
+          value: /ball/pose
+        - name: ball_twist_topic
+          value: /ball/velocity
+        - name: robot_pose_topic
+          value: /robot/pose
+        - name: out_topic
+          value: /ball_predictions_info
+        - name: publish_rate_hz
+          value: 100.0
+        - name: reset_timeout_s
+          value: 1.0

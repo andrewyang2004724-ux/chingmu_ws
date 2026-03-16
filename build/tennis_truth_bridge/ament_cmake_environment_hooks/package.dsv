@@ -1,0 +1,4 @@
+source;share/tennis_truth_bridge/local_setup.bash
+source;share/tennis_truth_bridge/local_setup.dsv
+source;share/tennis_truth_bridge/local_setup.sh
+source;share/tennis_truth_bridge/local_setup.zsh

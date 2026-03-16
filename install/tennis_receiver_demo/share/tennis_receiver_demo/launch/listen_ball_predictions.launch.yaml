@@ -1,0 +1,11 @@
+launch:
+  - node:
+      pkg: tennis_receiver_demo
+      exec: ball_predictions_listener_node
+      name: ball_predictions_listener_node
+      output: screen
+      param:
+        - name: topic
+          value: /ball_predictions_info
+        - name: print_every_n
+          value: 20

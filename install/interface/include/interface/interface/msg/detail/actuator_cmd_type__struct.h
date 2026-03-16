@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_c/interface/msg/detail/actuator_cmd_type__struct.h

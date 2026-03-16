@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/TaskIntentionResponse.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "#######################################################################################" "\n"
+      "Task intention response message" "\n"
+      "#######################################################################################")
+    struct TaskIntentionResponse {
+      @verbatim (language="comment", text=
+        "消息头")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "控制响应序号，与控制请求序号相同")
+      uint32 control_seq;
+
+      @verbatim (language="comment", text=
+        "控制执行结果，在TaskDefine中定义")
+      uint8 control_result;
+
+      @verbatim (language="comment", text=
+        "错误码")
+      int32 error;
+    };
+  };
+};

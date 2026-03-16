@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/motion_chs/ControlCommand.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/ActuatorCmd.idl"
+#include "interface/msg/ChassisVelocityCmd.idl"
+#include "interface/msg/MotorCmd.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "主控制命令消息 - 集成所有控制命令的统一接口")
+    struct ControlCommand {
+      @verbatim (language="comment", text=
+        "标准ROS消息头，包含时间戳和序列号")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "控制模式选择，决定后续哪个字段有效")
+      uint8 control_mode;
+
+      @verbatim (language="comment", text=
+        "底盘速度命令（control_mode = MISKY_CTL_MODE_ALL时有效）")
+      interface::msg::ChassisVelocityCmd chassis_cmd;
+
+      @verbatim (language="comment", text=
+        "轮组控制命令数组（control_mode = MISKY_CTL_MODE_WHEEL时有效）" "\n"
+        "支持同时控制多个轮子电机")
+      sequence<interface::msg::MotorCmd> wheel_cmds;
+
+      @verbatim (language="comment", text=
+        "执行机构命令数组（control_mode = MISKY_CTL_MODE_ACTUATOR时有效）" "\n"
+        "支持同时控制多个执行器")
+      sequence<interface::msg::ActuatorCmd> actuator_cmds;
+
+      @verbatim (language="comment", text=
+        "松弛模式标记（control_mode = MISKY_CTL_MODE_FREE时有效）")
+      boolean free_mode_active;
+    };
+  };
+};

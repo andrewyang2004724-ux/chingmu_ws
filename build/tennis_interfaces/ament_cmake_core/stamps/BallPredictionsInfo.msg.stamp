@@ -1,0 +1,26 @@
+std_msgs/Header header
+
+uint32 traj_id 0
+uint32 traj_type 0
+float64 init_time_stamp 0.0
+float64 last_time_stamp 0.0
+
+geometry_msgs/Pose robot_pose
+
+tennis_interfaces/BallReceivePoint[3] before_bounce_point
+tennis_interfaces/BallReceivePoint[3] after_bounce_point_up
+tennis_interfaces/BallReceivePoint[3] after_bounce_point_down
+tennis_interfaces/BallReceivePoint on_ground_point
+tennis_interfaces/BallReceivePoint bev_point
+
+tennis_interfaces/BallTrajectoryPoints position_points_in_robot_frame
+tennis_interfaces/BallTrajectoryPoints position_points_in_world_frame
+
+tennis_interfaces/Point3DStamped velocity_current
+tennis_interfaces/Point3DStamped velocity_average
+tennis_interfaces/Point3DStamped over_net_point
+
+tennis_interfaces/Point3DStamped rotation_current
+uint32 rotation_type 0
+float32 rotation_speed 0.0
+uint32 hit_type 0

@@ -1,0 +1,4 @@
+source;share/tennis_receiver_demo/local_setup.bash
+source;share/tennis_receiver_demo/local_setup.dsv
+source;share/tennis_receiver_demo/local_setup.sh
+source;share/tennis_receiver_demo/local_setup.zsh

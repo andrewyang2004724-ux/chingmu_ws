@@ -1,0 +1,13 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tennis_interfaces/msg/BallTrajectoryPoints.msg
+// generated code does not contain a copyright notice
+
+#include "tennis_interfaces/msg/Point3DStamped.idl"
+
+module tennis_interfaces {
+  module msg {
+    struct BallTrajectoryPoints {
+      sequence<tennis_interfaces::msg::Point3DStamped> points;
+    };
+  };
+};

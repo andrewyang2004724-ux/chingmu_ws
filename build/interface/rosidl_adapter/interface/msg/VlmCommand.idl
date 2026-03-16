@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/VlmCommand.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/Bounding2D.idl"
+#include "std_msgs/msg/Header.idl"
+#include "std_msgs/msg/String.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "VlmCommand.msg")
+    struct VlmCommand {
+      std_msgs::msg::Header header;
+
+      std_msgs::msg::String skill;
+
+      interface::msg::Bounding2D origin;
+
+      interface::msg::Bounding2D target;
+
+      std_msgs::msg::String remark;
+    };
+  };
+};

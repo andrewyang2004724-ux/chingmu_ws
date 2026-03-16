@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_typesupport_introspection_cpp/interface/msg/detail/vlm_command__rosidl_typesupport_introspection_cpp.hpp

@@ -1,0 +1,64 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tennis_interfaces/msg/BallPredictionsInfo.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+#include "tennis_interfaces/msg/BallReceivePoint.idl"
+#include "tennis_interfaces/msg/BallTrajectoryPoints.idl"
+#include "tennis_interfaces/msg/Point3DStamped.idl"
+
+module tennis_interfaces {
+  module msg {
+    typedef tennis_interfaces::msg::BallReceivePoint tennis_interfaces__msg__BallReceivePoint;
+    typedef tennis_interfaces__msg__BallReceivePoint tennis_interfaces__msg__BallReceivePoint__3[3];
+    struct BallPredictionsInfo {
+      std_msgs::msg::Header header;
+
+      @default (value=0)
+      uint32 traj_id;
+
+      @default (value=0)
+      uint32 traj_type;
+
+      @default (value=0.0)
+      double init_time_stamp;
+
+      @default (value=0.0)
+      double last_time_stamp;
+
+      geometry_msgs::msg::Pose robot_pose;
+
+      tennis_interfaces__msg__BallReceivePoint__3 before_bounce_point;
+
+      tennis_interfaces__msg__BallReceivePoint__3 after_bounce_point_up;
+
+      tennis_interfaces__msg__BallReceivePoint__3 after_bounce_point_down;
+
+      tennis_interfaces::msg::BallReceivePoint on_ground_point;
+
+      tennis_interfaces::msg::BallReceivePoint bev_point;
+
+      tennis_interfaces::msg::BallTrajectoryPoints position_points_in_robot_frame;
+
+      tennis_interfaces::msg::BallTrajectoryPoints position_points_in_world_frame;
+
+      tennis_interfaces::msg::Point3DStamped velocity_current;
+
+      tennis_interfaces::msg::Point3DStamped velocity_average;
+
+      tennis_interfaces::msg::Point3DStamped over_net_point;
+
+      tennis_interfaces::msg::Point3DStamped rotation_current;
+
+      @default (value=0)
+      uint32 rotation_type;
+
+      @default (value=0.0)
+      float rotation_speed;
+
+      @default (value=0)
+      uint32 hit_type;
+    };
+  };
+};

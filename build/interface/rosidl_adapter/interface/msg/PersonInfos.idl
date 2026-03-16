@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/PersonInfos.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/PersonInfo.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef interface::msg::PersonInfo interface__msg__PersonInfo;
+    typedef interface__msg__PersonInfo interface__msg__PersonInfo__10[10];
+    struct PersonInfos {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "seconds, 当前量测时间")
+      double time_stamp;
+
+      @verbatim (language="comment", text=
+        "实际person个数")
+      uint32 person_num;
+
+      interface__msg__PersonInfo__10 person_infos;
+    };
+  };
+};

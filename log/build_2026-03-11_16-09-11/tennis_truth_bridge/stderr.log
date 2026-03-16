@@ -1,0 +1,7 @@
+/home/sti/chingmu_ws/src/tennis_truth_bridge/src/mocap_to_ball_predictions_node.cpp:14:10: fatal error: interface/msg/perception/ball_predictions_info.hpp: 没有那个文件或目录
+   14 | #include "interface/msg/perception/ball_predictions_info.hpp"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/mocap_to_ball_predictions_node.dir/build.make:76：CMakeFiles/mocap_to_ball_predictions_node.dir/src/mocap_to_ball_predictions_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/mocap_to_ball_predictions_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

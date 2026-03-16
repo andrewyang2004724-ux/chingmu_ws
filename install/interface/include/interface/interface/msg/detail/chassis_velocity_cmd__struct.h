@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_c/interface/msg/detail/chassis_velocity_cmd__struct.h

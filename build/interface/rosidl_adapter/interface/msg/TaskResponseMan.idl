@@ -1,0 +1,63 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/TaskResponseMan.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+#include "interface/msg/TaskParam.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "#######################################################################################" "\n"
+      "Control response message" "\n"
+      "1. 移动到目标位姿，控制机械臂末端移动到目标位姿" "\n"
+      "control_seq:    请求序号" "\n"
+      "control_result: 执行状态" "\n"
+      "target_pose:    执行失败原因为不可达时，期望底盘的目标位姿" "\n"
+      "2. 抓取目标物" "\n"
+      "control_seq:    请求序号" "\n"
+      "control_result: 执行状态" "\n"
+      "target_pose:    执行失败原因为不可达时，期望底盘的目标位姿" "\n"
+      "target_object:  执行成功时，抓取的目标物" "\n"
+      "3. 放置目标物" "\n"
+      "control_seq:    请求序号" "\n"
+      "control_result: 执行状态" "\n"
+      "target_pose:    执行失败原因为不可达时，期望底盘的目标位姿" "\n"
+      "target_place:   执行成功时，放置的目标位置" "\n"
+      "#######################################################################################")
+    struct TaskResponseMan {
+      @verbatim (language="comment", text=
+        "消息头")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "控制响应序号，与控制请求序号相同")
+      uint32 control_seq;
+
+      @verbatim (language="comment", text=
+        "控制执行结果，在TaskDefine中定义")
+      uint8 control_result;
+
+      @verbatim (language="comment", text=
+        "错误码")
+      int32 error;
+
+      @verbatim (language="comment", text=
+        "错误描述")
+      string error_desc;
+
+      @verbatim (language="comment", text=
+        "目标位姿，目标不可达时期望底盘的目标位姿")
+      geometry_msgs::msg::PoseStamped target_pose;
+
+      @verbatim (language="comment", text=
+        "目标物")
+      sequence<interface::msg::TaskParam> target_object;
+
+      @verbatim (language="comment", text=
+        "目标位置")
+      sequence<interface::msg::TaskParam> target_place;
+    };
+  };
+};

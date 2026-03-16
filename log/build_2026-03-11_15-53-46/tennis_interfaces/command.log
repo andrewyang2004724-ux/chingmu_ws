@@ -1,0 +1,6 @@
+Invoking command in '/home/sti/chingmu_ws/build/tennis_interfaces': /usr/bin/cmake /home/sti/chingmu_ws/src/tennis_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/sti/chingmu_ws/install/tennis_interfaces
+Invoked command in '/home/sti/chingmu_ws/build/tennis_interfaces' returned '0': /usr/bin/cmake /home/sti/chingmu_ws/src/tennis_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/sti/chingmu_ws/install/tennis_interfaces
+Invoking command in '/home/sti/chingmu_ws/build/tennis_interfaces': /usr/bin/cmake --build /home/sti/chingmu_ws/build/tennis_interfaces -- -j24 -l24
+Invoked command in '/home/sti/chingmu_ws/build/tennis_interfaces' returned '0': /usr/bin/cmake --build /home/sti/chingmu_ws/build/tennis_interfaces -- -j24 -l24
+Invoking command in '/home/sti/chingmu_ws/build/tennis_interfaces': /usr/bin/cmake --install /home/sti/chingmu_ws/build/tennis_interfaces
+Invoked command in '/home/sti/chingmu_ws/build/tennis_interfaces' returned '0': /usr/bin/cmake --install /home/sti/chingmu_ws/build/tennis_interfaces

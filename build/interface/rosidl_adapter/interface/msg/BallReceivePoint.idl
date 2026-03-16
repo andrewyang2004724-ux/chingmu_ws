@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/BallReceivePoint.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef double double__4[4];
+    struct BallReceivePoint {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "接球点")
+      geometry_msgs::msg::Pose pose;
+
+      @verbatim (language="comment", text=
+        "接球点x，y的协方差")
+      @default (value="(0.0, 0.0, 0.0, 0.0)")
+      double__4 covariance;
+
+      @verbatim (language="comment", text=
+        "预计接球时间,seconds，系统时间")
+      @default (value=0.0)
+      double time_to_receive;
+
+      @verbatim (language="comment", text=
+        "接球点信息是否有效")
+      @default (value=FALSE)
+      boolean pose_valid;
+    };
+  };
+};

@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/vrpn_mocap/ament_cmake_core/vrpn_mocapConfig.cmake

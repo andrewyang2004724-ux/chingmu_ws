@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/ArmStatus.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+#include "std_msgs/msg/String.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "ArmStatus.msg")
+    struct ArmStatus {
+      std_msgs::msg::Header header;
+
+      std_msgs::msg::String status;
+
+      boolean complete;
+
+      boolean reachable;
+
+      std_msgs::msg::String remark;
+    };
+  };
+};

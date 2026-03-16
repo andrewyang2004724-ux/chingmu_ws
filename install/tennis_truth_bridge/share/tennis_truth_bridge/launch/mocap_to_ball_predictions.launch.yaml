@@ -1,0 +1,19 @@
+launch:
+  - node:
+      pkg: tennis_truth_bridge
+      exec: mocap_to_ball_predictions_node
+      name: mocap_to_ball_predictions_node
+      output: screen
+      param:
+        - name: ball_pose_topic
+          value: /ball/pose
+        - name: ball_twist_topic
+          value: /ball/velocity
+        - name: robot_pose_topic
+          value: /robot/pose
+        - name: out_topic
+          value: /ball_predictions_info
+        - name: publish_rate_hz
+          value: 100.0
+        - name: reset_timeout_s
+          value: 1.0

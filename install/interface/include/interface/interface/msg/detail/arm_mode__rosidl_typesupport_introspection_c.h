@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_typesupport_introspection_c/interface/msg/detail/arm_mode__rosidl_typesupport_introspection_c.h

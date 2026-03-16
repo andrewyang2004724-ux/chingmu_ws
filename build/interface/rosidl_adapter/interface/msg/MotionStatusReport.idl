@@ -1,0 +1,83 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/motion_chs/MotionStatusReport.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef float float__4[4];
+    typedef float float__2[2];
+    @verbatim (language="comment", text=
+      "motion_status_report.msg" "\n"
+      "系统状态报告消息")
+    struct MotionStatusReport {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "IMU姿态信息" "\n"
+        "IMU x 轴倾角（滚转角） rad")
+      float imu_roll;
+
+      @verbatim (language="comment", text=
+        "IMU y 轴倾角（俯仰角） rad")
+      float imu_pitch;
+
+      @verbatim (language="comment", text=
+        "IMU角速度信息" "\n"
+        "IMU x轴角速度（滚转方向） rad/s")
+      float imu_ang_vel_x;
+
+      @verbatim (language="comment", text=
+        "IMU y轴角速度（俯仰方向） rad/s")
+      float imu_ang_vel_y;
+
+      @verbatim (language="comment", text=
+        "IMU z轴角速度（偏航方向） rad/s")
+      float imu_ang_vel_z;
+
+      @verbatim (language="comment", text=
+        "底盘速度信息（基于轮速计算）" "\n"
+        "底盘线速度 X 方向 m/s")
+      float lin_vel_x;
+
+      @verbatim (language="comment", text=
+        "底盘线速度 Y 方向 m/s")
+      float lin_vel_y;
+
+      @verbatim (language="comment", text=
+        "底盘角速度 Z 方向 rad/s")
+      float ang_vel_z;
+
+      @verbatim (language="comment", text=
+        "轮子状态信息" "\n"
+        "轮子速度 m/s [0左前, 1左后, 2右后, 3右前]")
+      float__4 wheel_vel;
+
+      @verbatim (language="comment", text=
+        "转向位置 rad [0左前, 1左后, 2右后, 3右前]")
+      float__4 steer_pos;
+
+      @verbatim (language="comment", text=
+        "转向速度 rad/s [0左前, 1左后, 2右后, 3右前]")
+      float__4 steer_vel;
+
+      @verbatim (language="comment", text=
+        "发球机构状态" "\n"
+        "发球俯仰角 rad")
+      float serving_pitch;
+
+      @verbatim (language="comment", text=
+        "发球俯仰角速度 rad/s")
+      float serving_pitch_vel;
+
+      @verbatim (language="comment", text=
+        "发球轮速度 m/s [0上发球轮, 1下发球轮]")
+      float__2 serving_wheel_vel;
+
+      @verbatim (language="comment", text=
+        "发球冷却时间 s")
+      float serving_cooldown;
+    };
+  };
+};

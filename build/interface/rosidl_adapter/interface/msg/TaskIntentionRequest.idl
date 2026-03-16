@@ -1,0 +1,41 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/TaskIntentionRequest.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "interface/msg/CustomDetection.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "#######################################################################################" "\n"
+      "Task intention request message" "\n"
+      "#######################################################################################")
+    struct TaskIntentionRequest {
+      @verbatim (language="comment", text=
+        "消息头")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "控制序号，序号相同时为重复控制命令")
+      uint32 control_seq;
+
+      @verbatim (language="comment", text=
+        "控制ID，对应场景任务类型，在TaskDefine中定义")
+      uint64 control_id;
+
+      @verbatim (language="comment", text=
+        "控制使能，True执行，False取消执行")
+      boolean control_enable;
+
+      @verbatim (language="comment", text=
+        "目标地点")
+      geometry_msgs::msg::Pose target_place;
+
+      @verbatim (language="comment", text=
+        "目标物")
+      interface::msg::CustomDetection target_object;
+    };
+  };
+};

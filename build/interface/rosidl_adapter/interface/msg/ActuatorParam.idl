@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/motion_chs/ActuatorParam.msg
+// generated code does not contain a copyright notice
+
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "执行机构参数消息" "\n"
+      "根据命令类型选择不同的参数")
+    struct ActuatorParam {
+      @verbatim (language="comment", text=
+        "目标位置（编码器计数或毫米）- 用于位置控制命令")
+      int32 position;
+
+      @verbatim (language="comment", text=
+        "目标速度（RPM或mm/s）- 用于速度控制命令")
+      int32 velocity;
+    };
+  };
+};

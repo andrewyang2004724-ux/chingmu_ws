@@ -1,0 +1,9 @@
+{
+  "package_name": "tennis_interfaces",
+  "non_idl_tuples": [
+    "/home/sti/chingmu_ws/src/tennis_interfaces:msg/Point3DStamped.msg",
+    "/home/sti/chingmu_ws/src/tennis_interfaces:msg/BallReceivePoint.msg",
+    "/home/sti/chingmu_ws/src/tennis_interfaces:msg/BallTrajectoryPoints.msg",
+    "/home/sti/chingmu_ws/src/tennis_interfaces:msg/BallPredictionsInfo.msg"
+  ]
+}

@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/CamerasDetsBalls.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/CameraDetectionBalls.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef interface::msg::CameraDetectionBalls interface__msg__CameraDetectionBalls;
+    typedef interface__msg__CameraDetectionBalls interface__msg__CameraDetectionBalls__2[2];
+    struct CamerasDetsBalls {
+      std_msgs::msg::Header header;
+
+      double time_stamp;
+
+      interface__msg__CameraDetectionBalls__2 all_camera_balls;
+    };
+  };
+};

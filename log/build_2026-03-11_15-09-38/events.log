@@ -1,0 +1,131 @@
+[0.000000] (-) TimerEvent: {}
+[0.000210] (vrpn_mocap) JobQueued: {'identifier': 'vrpn_mocap', 'dependencies': OrderedDict()}
+[0.000417] (vrpn_mocap) JobStarted: {'identifier': 'vrpn_mocap'}
+[0.005957] (vrpn_mocap) JobProgress: {'identifier': 'vrpn_mocap', 'progress': 'cmake'}
+[0.007295] (vrpn_mocap) JobProgress: {'identifier': 'vrpn_mocap', 'progress': 'build'}
+[0.007412] (vrpn_mocap) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sti/chingmu_ws/build/vrpn_mocap', '--', '-j24', '-l24'], 'cwd': '/home/sti/chingmu_ws/build/vrpn_mocap', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/sti/chingmu_ws'), ('TERM_PROGRAM_VERSION', '1.106.3'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2686'), ('SYSTEMD_EXEC_PID', '2853'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '73624'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('JOURNAL_STREAM', '8:17363'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2824,unix/sti:/tmp/.ICE-unix/2824'), ('INVOCATION_ID', 'e232a3ed38554280ad776d15c7077a26'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0BC6L3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-246b35ab10.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/vrpn_mocap'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.064810] (vrpn_mocap) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.100027] (-) TimerEvent: {}
+[0.155248] (vrpn_mocap) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.174211] (vrpn_mocap) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.175670] (vrpn_mocap) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.179365] (vrpn_mocap) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.184717] (vrpn_mocap) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.191245] (vrpn_mocap) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.200279] (-) TimerEvent: {}
+[0.213519] (vrpn_mocap) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.215084] (vrpn_mocap) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.229575] (vrpn_mocap) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.257890] (vrpn_mocap) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.265362] (vrpn_mocap) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.267424] (vrpn_mocap) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.300505] (-) TimerEvent: {}
+[0.305517] (vrpn_mocap) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[0.306134] (vrpn_mocap) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.306289] (vrpn_mocap) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /opt/ros/humble/include/rclcpp;/opt/ros/humble/include/rclcpp;$<BUILD_INTERFACE:/home/sti/chingmu_ws/src/vrpn_mocap/include>\n'}
+[0.306351] (vrpn_mocap) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.306585] (vrpn_mocap) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[0.306657] (vrpn_mocap) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[0.307009] (vrpn_mocap) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.307887] (vrpn_mocap) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.308049] (vrpn_mocap) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.308106] (vrpn_mocap) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.308692] (vrpn_mocap) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.314647] (vrpn_mocap) StdoutLine: {'line': b'-- Generating done\n'}
+[0.316475] (vrpn_mocap) StdoutLine: {'line': b'-- Build files have been written to: /home/sti/chingmu_ws/build/vrpn_mocap\n'}
+[0.333877] (vrpn_mocap) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target vrpn_mocap\x1b[0m\n'}
+[0.365820] (vrpn_mocap) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/vrpn_mocap.dir/src/tracker.cpp.o\x1b[0m\n'}
+[0.366273] (vrpn_mocap) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/vrpn_mocap.dir/src/client.cpp.o\x1b[0m\n'}
+[0.400776] (-) TimerEvent: {}
+[0.501203] (-) TimerEvent: {}
+[0.601586] (-) TimerEvent: {}
+[0.701968] (-) TimerEvent: {}
+[0.802430] (-) TimerEvent: {}
+[0.902835] (-) TimerEvent: {}
+[1.003255] (-) TimerEvent: {}
+[1.103680] (-) TimerEvent: {}
+[1.203956] (-) TimerEvent: {}
+[1.304378] (-) TimerEvent: {}
+[1.404773] (-) TimerEvent: {}
+[1.505176] (-) TimerEvent: {}
+[1.605564] (-) TimerEvent: {}
+[1.705967] (-) TimerEvent: {}
+[1.806395] (-) TimerEvent: {}
+[1.906814] (-) TimerEvent: {}
+[2.007212] (-) TimerEvent: {}
+[2.107487] (-) TimerEvent: {}
+[2.207876] (-) TimerEvent: {}
+[2.308261] (-) TimerEvent: {}
+[2.408637] (-) TimerEvent: {}
+[2.509011] (-) TimerEvent: {}
+[2.609424] (-) TimerEvent: {}
+[2.709800] (-) TimerEvent: {}
+[2.810177] (-) TimerEvent: {}
+[2.910486] (-) TimerEvent: {}
+[3.010717] (-) TimerEvent: {}
+[3.111027] (-) TimerEvent: {}
+[3.211267] (-) TimerEvent: {}
+[3.311484] (-) TimerEvent: {}
+[3.411734] (-) TimerEvent: {}
+[3.512027] (-) TimerEvent: {}
+[3.612287] (-) TimerEvent: {}
+[3.712508] (-) TimerEvent: {}
+[3.812740] (-) TimerEvent: {}
+[3.912978] (-) TimerEvent: {}
+[4.013276] (-) TimerEvent: {}
+[4.113525] (-) TimerEvent: {}
+[4.213778] (-) TimerEvent: {}
+[4.314087] (-) TimerEvent: {}
+[4.414483] (-) TimerEvent: {}
+[4.435067] (vrpn_mocap) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX static library libvrpn_mocap.a\x1b[0m\n'}
+[4.501099] (vrpn_mocap) StdoutLine: {'line': b'[ 60%] Built target vrpn_mocap\n'}
+[4.509243] (vrpn_mocap) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target client_node\x1b[0m\n'}
+[4.514697] (-) TimerEvent: {}
+[4.523112] (vrpn_mocap) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/client_node.dir/src/client_node.cpp.o\x1b[0m\n'}
+[4.614918] (-) TimerEvent: {}
+[4.715316] (-) TimerEvent: {}
+[4.815699] (-) TimerEvent: {}
+[4.916047] (-) TimerEvent: {}
+[5.016441] (-) TimerEvent: {}
+[5.116722] (-) TimerEvent: {}
+[5.217076] (-) TimerEvent: {}
+[5.317375] (-) TimerEvent: {}
+[5.417744] (-) TimerEvent: {}
+[5.518043] (-) TimerEvent: {}
+[5.618328] (-) TimerEvent: {}
+[5.718689] (-) TimerEvent: {}
+[5.811987] (vrpn_mocap) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable client_node\x1b[0m\n'}
+[5.818810] (-) TimerEvent: {}
+[5.919086] (-) TimerEvent: {}
+[5.994618] (vrpn_mocap) StdoutLine: {'line': b'[100%] Built target client_node\n'}
+[6.003152] (vrpn_mocap) CommandEnded: {'returncode': 0}
+[6.004352] (vrpn_mocap) JobProgress: {'identifier': 'vrpn_mocap', 'progress': 'install'}
+[6.013449] (vrpn_mocap) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sti/chingmu_ws/build/vrpn_mocap'], 'cwd': '/home/sti/chingmu_ws/build/vrpn_mocap', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/sti/chingmu_ws'), ('TERM_PROGRAM_VERSION', '1.106.3'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2686'), ('SYSTEMD_EXEC_PID', '2853'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '73624'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('JOURNAL_STREAM', '8:17363'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2824,unix/sti:/tmp/.ICE-unix/2824'), ('INVOCATION_ID', 'e232a3ed38554280ad776d15c7077a26'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0BC6L3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-246b35ab10.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/vrpn_mocap'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.019175] (-) TimerEvent: {}
+[6.022292] (vrpn_mocap) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.022522] (vrpn_mocap) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/lib/vrpn_mocap/libvrpn_mocap.a\n'}
+[6.029952] (vrpn_mocap) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/lib/vrpn_mocap/client_node\n'}
+[6.032178] (vrpn_mocap) StdoutLine: {'line': b'-- Set runtime path of "/home/sti/chingmu_ws/install/vrpn_mocap/lib/vrpn_mocap/client_node" to ""\n'}
+[6.032430] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/launch\n'}
+[6.032497] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/launch/client.launch\xef\xbc\x88\xe5\xa4\x8d\xe4\xbb\xb6\xef\xbc\x89.yaml\n'}
+[6.032538] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/launch/client.launch.yaml\n'}
+[6.032574] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/config\n'}
+[6.032610] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/config/client.yaml\n'}
+[6.032652] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/ament_index/resource_index/package_run_dependencies/vrpn_mocap\n'}
+[6.032686] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/ament_index/resource_index/parent_prefix_path/vrpn_mocap\n'}
+[6.032718] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/ament_prefix_path.sh\n'}
+[6.032750] (vrpn_mocap) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/ament_prefix_path.dsv\n'}
+[6.032784] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/path.sh\n'}
+[6.032820] (vrpn_mocap) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/path.dsv\n'}
+[6.033190] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.bash\n'}
+[6.033290] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.sh\n'}
+[6.033335] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.zsh\n'}
+[6.033384] (vrpn_mocap) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.dsv\n'}
+[6.033424] (vrpn_mocap) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/package.dsv\n'}
+[6.033620] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/ament_index/resource_index/packages/vrpn_mocap\n'}
+[6.033687] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/cmake/vrpn_mocapConfig.cmake\n'}
+[6.033730] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/cmake/vrpn_mocapConfig-version.cmake\n'}
+[6.033761] (vrpn_mocap) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/package.xml\n'}
+[6.034313] (vrpn_mocap) CommandEnded: {'returncode': 0}
+[6.049316] (vrpn_mocap) JobEnded: {'identifier': 'vrpn_mocap', 'rc': 0}
+[6.049514] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_typesupport_introspection_c/interface/msg/detail/joint_command__rosidl_typesupport_introspection_c.h

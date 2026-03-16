@@ -1,0 +1,4 @@
+/home/sti/chingmu_ws/build/tennis_interfaces/rosidl_adapter/tennis_interfaces:msg/Point3DStamped.idl
+/home/sti/chingmu_ws/build/tennis_interfaces/rosidl_adapter/tennis_interfaces:msg/BallReceivePoint.idl
+/home/sti/chingmu_ws/build/tennis_interfaces/rosidl_adapter/tennis_interfaces:msg/BallTrajectoryPoints.idl
+/home/sti/chingmu_ws/build/tennis_interfaces/rosidl_adapter/tennis_interfaces:msg/BallPredictionsInfo.idl

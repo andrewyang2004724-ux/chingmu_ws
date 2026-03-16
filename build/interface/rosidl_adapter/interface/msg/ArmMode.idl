@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/ArmMode.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    module ArmMode_Constants {
+      const uint8 JOINT_CONTROL_MODE_UNKNOWN = 0;
+      @verbatim (language="comment", text=
+        "位置控制")
+      const uint8 JOINT_CONTROL_MODE_POSITION = 1;
+      @verbatim (language="comment", text=
+        "零力控制")
+      const uint8 JOINT_CONTROL_MODE_FORCE_ZERO = 2;
+    };
+    struct ArmMode {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "关节控制模式")
+      uint8 joint_control_mode;
+    };
+  };
+};

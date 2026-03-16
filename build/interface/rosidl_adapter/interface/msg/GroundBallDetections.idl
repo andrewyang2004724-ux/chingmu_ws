@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/GroundBallDetections.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/GroundBallDetection.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    typedef interface::msg::GroundBallDetection interface__msg__GroundBallDetection;
+    typedef interface__msg__GroundBallDetection interface__msg__GroundBallDetection__64[64];
+    @verbatim (language="comment", text=
+      "包含一帧内所有球检测结果")
+    struct GroundBallDetections {
+      @verbatim (language="comment", text=
+        "时间戳 + frame_id（世界/相机坐标系）")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "追踪的球数量")
+      uint32 ball_num;
+
+      @verbatim (language="comment", text=
+        "每个球一个 BallDetection，动态数组（可扩展）")
+      interface__msg__GroundBallDetection__64 balls;
+    };
+  };
+};

@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/ament_cmake_environment_hooks/local_setup.bash

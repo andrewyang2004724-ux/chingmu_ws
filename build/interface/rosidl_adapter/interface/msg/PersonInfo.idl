@@ -1,0 +1,47 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/PersonInfo.msg
+// generated code does not contain a copyright notice
+
+#include "interface/msg/Ball2DInfo.idl"
+#include "interface/msg/Point3D.idl"
+#include "interface/msg/Point3DStamped.idl"
+
+module interface {
+  module msg {
+    typedef interface::msg::Point3D interface__msg__Point3D;
+    typedef interface__msg__Point3D interface__msg__Point3D__33[33];
+    struct PersonInfo {
+      @verbatim (language="comment", text=
+        "球员ID，同一个用户一个ID")
+      uint32 user_id;
+
+      @verbatim (language="comment", text=
+        "0：用户类型：非球员/球员（球员包含挥拍击球，等待，移动子类别）")
+      uint32 user_type;
+
+      @verbatim (language="comment", text=
+        "球员位置")
+      interface::msg::Point3DStamped pos_in_world;
+
+      @verbatim (language="comment", text=
+        "球员速度")
+      interface::msg::Point3DStamped user_velocity;
+
+      @verbatim (language="comment", text=
+        "球员位置（机器人坐标系）")
+      interface::msg::Point3DStamped pos_in_robot;
+
+      @verbatim (language="comment", text=
+        "2D检测框")
+      interface::msg::Ball2DInfo bbox2d;
+
+      @verbatim (language="comment", text=
+        "2D 骨骼关键点，若有")
+      interface__msg__Point3D__33 pose_keypoints;
+
+      @verbatim (language="comment", text=
+        "击球点（用户击球位置），若有")
+      interface::msg::Point3D hit_point;
+    };
+  };
+};

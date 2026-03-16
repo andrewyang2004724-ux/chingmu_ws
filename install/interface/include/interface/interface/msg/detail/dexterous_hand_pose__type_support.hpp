@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_cpp/interface/msg/detail/dexterous_hand_pose__type_support.hpp

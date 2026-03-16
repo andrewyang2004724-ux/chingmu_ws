@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_cpp/interface/msg/motor_status_array.hpp

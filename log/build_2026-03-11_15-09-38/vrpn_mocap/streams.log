@@ -1,0 +1,63 @@
+[0.009s] Invoking command in '/home/sti/chingmu_ws/build/vrpn_mocap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sti/chingmu_ws/build/vrpn_mocap -- -j24 -l24
+[0.065s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.155s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.174s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.175s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.179s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.184s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.191s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.213s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.215s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.229s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.257s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.265s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.267s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.305s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.306s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.306s] -- Configured cppcheck include dirs: /opt/ros/humble/include/rclcpp;/opt/ros/humble/include/rclcpp;$<BUILD_INTERFACE:/home/sti/chingmu_ws/src/vrpn_mocap/include>
+[0.306s] -- Configured cppcheck exclude dirs and/or files: 
+[0.306s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.306s] -- Configured cpplint exclude dirs and/or files: 
+[0.307s] -- Added test 'lint_cmake' to check CMake code style
+[0.307s] -- Added test 'uncrustify' to check C / C++ code style
+[0.308s] -- Configured uncrustify additional arguments: 
+[0.308s] -- Added test 'xmllint' to check XML markup files
+[0.308s] -- Configuring done
+[0.314s] -- Generating done
+[0.316s] -- Build files have been written to: /home/sti/chingmu_ws/build/vrpn_mocap
+[0.333s] [35m[1mConsolidate compiler generated dependencies of target vrpn_mocap[0m
+[0.366s] [ 20%] [32mBuilding CXX object CMakeFiles/vrpn_mocap.dir/src/tracker.cpp.o[0m
+[0.366s] [ 40%] [32mBuilding CXX object CMakeFiles/vrpn_mocap.dir/src/client.cpp.o[0m
+[4.435s] [ 60%] [32m[1mLinking CXX static library libvrpn_mocap.a[0m
+[4.501s] [ 60%] Built target vrpn_mocap
+[4.509s] [35m[1mConsolidate compiler generated dependencies of target client_node[0m
+[4.523s] [ 80%] [32mBuilding CXX object CMakeFiles/client_node.dir/src/client_node.cpp.o[0m
+[5.812s] [100%] [32m[1mLinking CXX executable client_node[0m
+[5.994s] [100%] Built target client_node
+[6.003s] Invoked command in '/home/sti/chingmu_ws/build/vrpn_mocap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sti/chingmu_ws/build/vrpn_mocap -- -j24 -l24
+[6.013s] Invoking command in '/home/sti/chingmu_ws/build/vrpn_mocap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sti/chingmu_ws/build/vrpn_mocap
+[6.022s] -- Install configuration: ""
+[6.022s] -- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/lib/vrpn_mocap/libvrpn_mocap.a
+[6.030s] -- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/lib/vrpn_mocap/client_node
+[6.032s] -- Set runtime path of "/home/sti/chingmu_ws/install/vrpn_mocap/lib/vrpn_mocap/client_node" to ""
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/launch
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/launch/client.launch（复件）.yaml
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/launch/client.launch.yaml
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/config
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/config/client.yaml
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/ament_index/resource_index/package_run_dependencies/vrpn_mocap
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/ament_index/resource_index/parent_prefix_path/vrpn_mocap
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/ament_prefix_path.sh
+[6.032s] -- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/ament_prefix_path.dsv
+[6.032s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/path.sh
+[6.032s] -- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/environment/path.dsv
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.bash
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.sh
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.zsh
+[6.033s] -- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/local_setup.dsv
+[6.033s] -- Installing: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/package.dsv
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/ament_index/resource_index/packages/vrpn_mocap
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/cmake/vrpn_mocapConfig.cmake
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/cmake/vrpn_mocapConfig-version.cmake
+[6.033s] -- Up-to-date: /home/sti/chingmu_ws/install/vrpn_mocap/share/vrpn_mocap/package.xml
+[6.034s] Invoked command in '/home/sti/chingmu_ws/build/vrpn_mocap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sti/chingmu_ws/build/vrpn_mocap

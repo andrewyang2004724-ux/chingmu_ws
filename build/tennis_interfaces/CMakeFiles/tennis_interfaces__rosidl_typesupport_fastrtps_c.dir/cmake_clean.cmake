@@ -1,0 +1,25 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_predictions_info__type_support_c.cpp.o"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_predictions_info__type_support_c.cpp.o.d"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_receive_point__type_support_c.cpp.o"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_receive_point__type_support_c.cpp.o.d"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_trajectory_points__type_support_c.cpp.o"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_trajectory_points__type_support_c.cpp.o.d"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/point3_d_stamped__type_support_c.cpp.o"
+  "CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/point3_d_stamped__type_support_c.cpp.o.d"
+  "libtennis_interfaces__rosidl_typesupport_fastrtps_c.pdb"
+  "libtennis_interfaces__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_predictions_info__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_predictions_info__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_receive_point__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_receive_point__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_trajectory_points__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/ball_trajectory_points__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/point3_d_stamped__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/tennis_interfaces/msg/detail/point3_d_stamped__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/tennis_interfaces__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/perception/Point3DStamped.msg
+// generated code does not contain a copyright notice
+
+
+module interface {
+  module msg {
+    struct Point3DStamped {
+      @default (value=0.0)
+      double x;
+
+      @default (value=0.0)
+      double y;
+
+      @default (value=0.0)
+      double z;
+
+      @verbatim (language="comment", text=
+        "timestamp, 单位秒，系统时间")
+      @default (value=0.0)
+      double t;
+    };
+  };
+};

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "tennis_interfaces__py",
+		"source" : "/home/sti/chingmu_ws/build/tennis_interfaces/tennis_interfaces__py"
+	}
+}

@@ -1,0 +1,8 @@
+[0.000000] (-) TimerEvent: {}
+[0.000151] (-) JobUnselected: {'identifier': 'interface'}
+[0.000363] (-) JobUnselected: {'identifier': 'tennis_interfaces'}
+[0.000399] (-) JobUnselected: {'identifier': 'vrpn_mocap'}
+[0.000425] (tennis_truth_bridge) JobQueued: {'identifier': 'tennis_truth_bridge', 'dependencies': OrderedDict([('interface', '/home/sti/chingmu_ws/install/interface')])}
+[0.000470] (tennis_truth_bridge) JobStarted: {'identifier': 'tennis_truth_bridge'}
+[0.014482] (tennis_truth_bridge) JobEnded: {'identifier': 'tennis_truth_bridge', 'rc': 1}
+[0.024772] (-) EventReactorShutdown: {}

@@ -1,0 +1,38 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/motion_chs/ActuatorCmdType.msg
+// generated code does not contain a copyright notice
+
+
+module interface {
+  module msg {
+    module ActuatorCmdType_Constants {
+      @verbatim (language="comment", text=
+        "紧急停止 - 立即停止执行器运动")
+      const uint8 ACTUATOR_CMD_STOP = 0;
+      @verbatim (language="comment", text=
+        "回零位 - 执行器返回机械零点")
+      const uint8 ACTUATOR_CMD_HOME = 1;
+      @verbatim (language="comment", text=
+        "绝对位置控制 - 移动到指定绝对位置")
+      const uint8 ACTUATOR_CMD_ABS_POS = 2;
+      @verbatim (language="comment", text=
+        "速度控制 - 以指定速度连续运动")
+      const uint8 ACTUATOR_CMD_VELOCITY = 3;
+      @verbatim (language="comment", text=
+        "点动模式 - 增量式位置移动")
+      const uint8 ACTUATOR_CMD_JOG = 4;
+      @verbatim (language="comment", text=
+        "连续模式 - 特殊连续运动控制")
+      const uint8 ACTUATOR_CMD_CONTINU = 5;
+      @verbatim (language="comment", text=
+        "命令类型数量上限（内部使用）")
+      const uint8 ACTUATOR_CMD_MAX = 6;
+    };
+    @verbatim (language="comment", text=
+      "执行机构命令类型枚举定义" "\n"
+      "指定执行器的具体控制方式")
+    struct ActuatorCmdType {
+      uint8 structure_needs_at_least_one_member;
+    };
+  };
+};

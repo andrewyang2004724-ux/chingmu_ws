@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/interface/msg/JointCommand.msg

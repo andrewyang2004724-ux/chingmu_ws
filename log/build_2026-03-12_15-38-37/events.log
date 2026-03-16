@@ -1,0 +1,944 @@
+[0.000000] (-) TimerEvent: {}
+[0.000261] (-) JobUnselected: {'identifier': 'tennis_interfaces'}
+[0.000283] (-) JobUnselected: {'identifier': 'vrpn_mocap'}
+[0.000293] (interface) JobQueued: {'identifier': 'interface', 'dependencies': OrderedDict()}
+[0.000303] (tennis_truth_bridge) JobQueued: {'identifier': 'tennis_truth_bridge', 'dependencies': OrderedDict([('interface', '/home/sti/chingmu_ws/install/interface')])}
+[0.000643] (interface) JobStarted: {'identifier': 'interface'}
+[0.004950] (interface) JobProgress: {'identifier': 'interface', 'progress': 'cmake'}
+[0.005990] (interface) JobProgress: {'identifier': 'interface', 'progress': 'build'}
+[0.006022] (interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sti/chingmu_ws/build/interface', '--', '-j24', '-l24'], 'cwd': '/home/sti/chingmu_ws/build/interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/sti'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2812'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2782,unix/sti:/tmp/.ICE-unix/2782'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b898a99f_7af8_49a8_97db_891dadebb247'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.16YYL3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/interface'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.063691] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_generator_c\x1b[0m\n'}
+[0.063820] (interface) StdoutLine: {'line': b'[  0%] Built target interface__cpp\n'}
+[0.065967] (interface) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_symlink_interface\n'}
+[0.075874] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.077924] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.079591] (interface) StdoutLine: {'line': b'[ 12%] Built target interface__rosidl_generator_c\n'}
+[0.080371] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.089104] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_c\x1b[0m\n'}
+[0.089888] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.092465] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.094818] (interface) StdoutLine: {'line': b'[ 24%] Built target interface__rosidl_typesupport_cpp\n'}
+[0.100033] (-) TimerEvent: {}
+[0.100807] (interface) StdoutLine: {'line': b'[ 36%] Built target interface__rosidl_typesupport_fastrtps_cpp\n'}
+[0.102097] (interface) StdoutLine: {'line': b'[ 49%] Built target interface__rosidl_typesupport_c\n'}
+[0.103025] (interface) StdoutLine: {'line': b'[ 62%] Built target interface__rosidl_typesupport_introspection_cpp\n'}
+[0.103951] (interface) StdoutLine: {'line': b'[ 75%] Built target interface__rosidl_typesupport_introspection_c\n'}
+[0.113553] (interface) StdoutLine: {'line': b'[ 88%] Built target interface__rosidl_typesupport_fastrtps_c\n'}
+[0.128179] (interface) StdoutLine: {'line': b'[ 88%] Built target interface\n'}
+[0.143134] (interface) StdoutLine: {'line': b'[ 88%] Built target interface__py\n'}
+[0.156267] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_generator_py\x1b[0m\n'}
+[0.178304] (interface) StdoutLine: {'line': b'running egg_info\n'}
+[0.178530] (interface) StdoutLine: {'line': b'[100%] Built target interface__rosidl_generator_py\n'}
+[0.178612] (interface) StdoutLine: {'line': b'writing interface.egg-info/PKG-INFO\n'}
+[0.178683] (interface) StdoutLine: {'line': b'writing dependency_links to interface.egg-info/dependency_links.txt\n'}
+[0.178762] (interface) StdoutLine: {'line': b'writing top-level names to interface.egg-info/top_level.txt\n'}
+[0.180177] (interface) StdoutLine: {'line': b"reading manifest file 'interface.egg-info/SOURCES.txt'\n"}
+[0.180550] (interface) StdoutLine: {'line': b"writing manifest file 'interface.egg-info/SOURCES.txt'\n"}
+[0.185147] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[0.186355] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[0.186596] (interface) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[0.194268] (interface) StdoutLine: {'line': b'[100%] Built target interface__rosidl_typesupport_introspection_c__pyext\n'}
+[0.195307] (interface) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_interface_egg\n'}
+[0.196396] (interface) StdoutLine: {'line': b'[100%] Built target interface__rosidl_typesupport_c__pyext\n'}
+[0.196756] (interface) StdoutLine: {'line': b'[100%] Built target interface__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.200087] (-) TimerEvent: {}
+[0.205049] (interface) CommandEnded: {'returncode': 0}
+[0.205779] (interface) JobProgress: {'identifier': 'interface', 'progress': 'install'}
+[0.210715] (interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sti/chingmu_ws/build/interface'], 'cwd': '/home/sti/chingmu_ws/build/interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/sti'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2812'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2782,unix/sti:/tmp/.ICE-unix/2782'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b898a99f_7af8_49a8_97db_891dadebb247'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.16YYL3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/interface'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.214464] (interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.216372] (interface) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.216483] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/ament_index/resource_index/rosidl_interfaces/interface\n'}
+[0.217267] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/actuator_cmd.h\n'}
+[0.217467] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/actuator_cmd_type.h\n'}
+[0.217534] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/actuator_param.h\n'}
+[0.217590] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/arm_mode.h\n'}
+[0.217644] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/arm_status.h\n'}
+[0.217697] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/arx_joint.h\n'}
+[0.217794] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball2_d_info.h\n'}
+[0.217850] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball_predictions_info.h\n'}
+[0.218065] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball_receive_point.h\n'}
+[0.218138] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball_trajectory_points.h\n'}
+[0.218194] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/bounding2_d.h\n'}
+[0.218247] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/camera_detection_balls.h\n'}
+[0.218300] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/cameras_dets_balls.h\n'}
+[0.218473] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/cart_command.h\n'}
+[0.218562] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/chassis_velocity_cmd.h\n'}
+[0.218619] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/control_command.h\n'}
+[0.218672] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/control_mode.h\n'}
+[0.218724] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/custom_detection.h\n'}
+[0.218778] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/custom_detection_array.h\n'}
+[0.218832] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__functions.h\n'}
+[0.218920] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__struct.h\n'}
+[0.218985] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__type_support.h\n'}
+[0.219037] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__functions.h\n'}
+[0.219089] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__struct.h\n'}
+[0.219140] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__type_support.h\n'}
+[0.219192] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__functions.h\n'}
+[0.219243] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__struct.h\n'}
+[0.219295] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__type_support.h\n'}
+[0.219346] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__functions.h\n'}
+[0.219437] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__struct.h\n'}
+[0.219489] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__type_support.h\n'}
+[0.219541] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__functions.h\n'}
+[0.219592] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__struct.h\n'}
+[0.219669] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__type_support.h\n'}
+[0.219721] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__functions.h\n'}
+[0.219772] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__struct.h\n'}
+[0.219871] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__type_support.h\n'}
+[0.219925] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__functions.h\n'}
+[0.220003] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__struct.h\n'}
+[0.220057] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__type_support.h\n'}
+[0.220110] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__functions.h\n'}
+[0.220163] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__struct.h\n'}
+[0.220215] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__type_support.h\n'}
+[0.220268] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__functions.h\n'}
+[0.220351] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__struct.h\n'}
+[0.220415] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__type_support.h\n'}
+[0.220468] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__functions.h\n'}
+[0.220560] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__struct.h\n'}
+[0.220613] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__type_support.h\n'}
+[0.220666] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__functions.h\n'}
+[0.220719] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__struct.h\n'}
+[0.220771] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__type_support.h\n'}
+[0.220827] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__functions.h\n'}
+[0.220938] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__struct.h\n'}
+[0.221003] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__type_support.h\n'}
+[0.221074] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__functions.h\n'}
+[0.221127] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__struct.h\n'}
+[0.221179] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__type_support.h\n'}
+[0.221232] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__functions.h\n'}
+[0.221284] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__struct.h\n'}
+[0.221337] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__type_support.h\n'}
+[0.221432] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__functions.h\n'}
+[0.221485] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__struct.h\n'}
+[0.221537] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__type_support.h\n'}
+[0.221589] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__functions.h\n'}
+[0.221642] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__struct.h\n'}
+[0.221694] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__type_support.h\n'}
+[0.221787] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__functions.h\n'}
+[0.221858] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__struct.h\n'}
+[0.221931] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__type_support.h\n'}
+[0.221984] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__functions.h\n'}
+[0.222037] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__struct.h\n'}
+[0.222089] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__type_support.h\n'}
+[0.222142] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__functions.h\n'}
+[0.222195] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__struct.h\n'}
+[0.222248] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__type_support.h\n'}
+[0.222300] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__functions.h\n'}
+[0.222391] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__struct.h\n'}
+[0.222475] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__type_support.h\n'}
+[0.222529] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__functions.h\n'}
+[0.222582] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__struct.h\n'}
+[0.222634] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__type_support.h\n'}
+[0.222687] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__functions.h\n'}
+[0.222739] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__struct.h\n'}
+[0.222796] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__type_support.h\n'}
+[0.222850] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__functions.h\n'}
+[0.222953] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__struct.h\n'}
+[0.223006] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__type_support.h\n'}
+[0.223059] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__functions.h\n'}
+[0.223112] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__struct.h\n'}
+[0.223165] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__type_support.h\n'}
+[0.223216] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__functions.h\n'}
+[0.223267] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__struct.h\n'}
+[0.223359] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__type_support.h\n'}
+[0.223411] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__functions.h\n'}
+[0.223462] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__struct.h\n'}
+[0.223537] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__type_support.h\n'}
+[0.223590] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__functions.h\n'}
+[0.223641] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__struct.h\n'}
+[0.223693] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__type_support.h\n'}
+[0.223774] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__functions.h\n'}
+[0.223826] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__struct.h\n'}
+[0.223876] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__type_support.h\n'}
+[0.223926] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__functions.h\n'}
+[0.223973] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__struct.h\n'}
+[0.224021] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__type_support.h\n'}
+[0.224068] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__functions.h\n'}
+[0.224116] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__struct.h\n'}
+[0.224163] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__type_support.h\n'}
+[0.224221] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__functions.h\n'}
+[0.224269] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__struct.h\n'}
+[0.224317] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__type_support.h\n'}
+[0.224364] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__functions.h\n'}
+[0.224411] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__struct.h\n'}
+[0.224459] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__type_support.h\n'}
+[0.224510] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__functions.h\n'}
+[0.224561] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__struct.h\n'}
+[0.224612] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__type_support.h\n'}
+[0.224663] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__functions.h\n'}
+[0.224714] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__struct.h\n'}
+[0.224765] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__type_support.h\n'}
+[0.224821] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__functions.h\n'}
+[0.224992] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__struct.h\n'}
+[0.225047] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__type_support.h\n'}
+[0.225098] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__functions.h\n'}
+[0.225148] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__struct.h\n'}
+[0.225237] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__type_support.h\n'}
+[0.225296] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__functions.h\n'}
+[0.225363] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__struct.h\n'}
+[0.225429] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__type_support.h\n'}
+[0.225493] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__functions.h\n'}
+[0.225557] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__struct.h\n'}
+[0.225616] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__type_support.h\n'}
+[0.225681] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__functions.h\n'}
+[0.225746] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__struct.h\n'}
+[0.225817] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__type_support.h\n'}
+[0.225877] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__functions.h\n'}
+[0.225943] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__struct.h\n'}
+[0.226008] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__type_support.h\n'}
+[0.226072] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__functions.h\n'}
+[0.226214] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__struct.h\n'}
+[0.226273] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__type_support.h\n'}
+[0.226322] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__functions.h\n'}
+[0.226370] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__struct.h\n'}
+[0.226418] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__type_support.h\n'}
+[0.226466] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__functions.h\n'}
+[0.226518] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__struct.h\n'}
+[0.226566] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__type_support.h\n'}
+[0.226613] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__functions.h\n'}
+[0.226660] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__struct.h\n'}
+[0.226708] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__type_support.h\n'}
+[0.226755] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__functions.h\n'}
+[0.226810] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__struct.h\n'}
+[0.226859] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__type_support.h\n'}
+[0.226907] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__functions.h\n'}
+[0.226958] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__struct.h\n'}
+[0.227006] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__type_support.h\n'}
+[0.227055] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/dexterous_hand_pose.h\n'}
+[0.227103] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/dual_cart_command.h\n'}
+[0.227174] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/grasp_pose.h\n'}
+[0.227243] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/grasp_poses.h\n'}
+[0.227310] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/gripper_command.h\n'}
+[0.227376] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ground_ball_detection.h\n'}
+[0.227440] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ground_ball_detections.h\n'}
+[0.227498] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/image_feature_matching.h\n'}
+[0.227562] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/joint_command.h\n'}
+[0.227628] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/joint_state.h\n'}
+[0.227691] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motion_status_report.h\n'}
+[0.227758] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motor_cmd.h\n'}
+[0.227823] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motor_status.h\n'}
+[0.227884] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motor_status_array.h\n'}
+[0.228014] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/person_info.h\n'}
+[0.228051] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/person_infos.h\n'}
+[0.228076] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/point3_d.h\n'}
+[0.228099] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/point3_d_stamped.h\n'}
+[0.228152] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.228178] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_define.h\n'}
+[0.228201] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_intention_request.h\n'}
+[0.228224] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_intention_response.h\n'}
+[0.228246] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_param.h\n'}
+[0.228268] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_request_man.h\n'}
+[0.228289] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_request_nav.h\n'}
+[0.228311] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_response_man.h\n'}
+[0.228334] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_response_nav.h\n'}
+[0.228355] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/vlm_command.h\n'}
+[0.228377] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/library_path.sh\n'}
+[0.228398] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/library_path.dsv\n'}
+[0.228419] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228459] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228481] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228503] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228524] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228545] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228566] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228599] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228621] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228642] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228663] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228684] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228704] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228725] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228746] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228766] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228823] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228848] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228879] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228901] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228922] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228943] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228964] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__rosidl_typesupport_fastrtps_c.h\n'}
+[0.228985] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229005] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229026] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229046] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229082] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229102] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229122] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229142] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229163] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229183] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229204] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229224] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229244] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229264] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229284] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229304] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229324] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229345] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229365] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229386] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229407] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229426] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229469] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.229500] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.229523] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/actuator_cmd.hpp\n'}
+[0.229552] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/actuator_cmd_type.hpp\n'}
+[0.229574] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/actuator_param.hpp\n'}
+[0.229596] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/arm_mode.hpp\n'}
+[0.229617] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/arm_status.hpp\n'}
+[0.229638] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/arx_joint.hpp\n'}
+[0.229658] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball2_d_info.hpp\n'}
+[0.229691] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball_predictions_info.hpp\n'}
+[0.229713] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball_receive_point.hpp\n'}
+[0.229734] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ball_trajectory_points.hpp\n'}
+[0.229754] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/bounding2_d.hpp\n'}
+[0.229774] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/camera_detection_balls.hpp\n'}
+[0.229798] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/cameras_dets_balls.hpp\n'}
+[0.229818] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/cart_command.hpp\n'}
+[0.229839] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/chassis_velocity_cmd.hpp\n'}
+[0.229860] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/control_command.hpp\n'}
+[0.229880] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/control_mode.hpp\n'}
+[0.229900] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/custom_detection.hpp\n'}
+[0.229920] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/custom_detection_array.hpp\n'}
+[0.229940] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__builder.hpp\n'}
+[0.229960] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__struct.hpp\n'}
+[0.229980] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__traits.hpp\n'}
+[0.230000] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__type_support.hpp\n'}
+[0.230021] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__builder.hpp\n'}
+[0.230042] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__struct.hpp\n'}
+[0.230070] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__traits.hpp\n'}
+[0.230092] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__type_support.hpp\n'}
+[0.230113] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__builder.hpp\n'}
+[0.230135] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__struct.hpp\n'}
+[0.230156] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__traits.hpp\n'}
+[0.230177] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__type_support.hpp\n'}
+[0.230198] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__builder.hpp\n'}
+[0.230247] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__struct.hpp\n'}
+[0.230274] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__traits.hpp\n'}
+[0.230294] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__type_support.hpp\n'}
+[0.230315] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__builder.hpp\n'}
+[0.230335] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__struct.hpp\n'}
+[0.230356] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__traits.hpp\n'}
+[0.230389] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__type_support.hpp\n'}
+[0.230411] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__builder.hpp\n'}
+[0.230431] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__struct.hpp\n'}
+[0.230452] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__traits.hpp\n'}
+[0.230472] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__type_support.hpp\n'}
+[0.230492] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__builder.hpp\n'}
+[0.230513] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__struct.hpp\n'}
+[0.230533] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__traits.hpp\n'}
+[0.230554] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__type_support.hpp\n'}
+[0.230575] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__builder.hpp\n'}
+[0.230610] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__struct.hpp\n'}
+[0.230632] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__traits.hpp\n'}
+[0.230653] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__type_support.hpp\n'}
+[0.230674] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__builder.hpp\n'}
+[0.230694] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__struct.hpp\n'}
+[0.230714] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__traits.hpp\n'}
+[0.230735] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__type_support.hpp\n'}
+[0.230755] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__builder.hpp\n'}
+[0.230777] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__struct.hpp\n'}
+[0.230798] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__traits.hpp\n'}
+[0.230819] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__type_support.hpp\n'}
+[0.230839] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__builder.hpp\n'}
+[0.230859] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__struct.hpp\n'}
+[0.230880] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__traits.hpp\n'}
+[0.230899] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__type_support.hpp\n'}
+[0.230919] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__builder.hpp\n'}
+[0.230961] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__struct.hpp\n'}
+[0.230980] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__traits.hpp\n'}
+[0.231001] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__type_support.hpp\n'}
+[0.231031] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__builder.hpp\n'}
+[0.231053] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__struct.hpp\n'}
+[0.231074] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__traits.hpp\n'}
+[0.231104] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__type_support.hpp\n'}
+[0.231125] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__builder.hpp\n'}
+[0.231146] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__struct.hpp\n'}
+[0.231167] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__traits.hpp\n'}
+[0.231188] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__type_support.hpp\n'}
+[0.231210] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__builder.hpp\n'}
+[0.231231] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__struct.hpp\n'}
+[0.231251] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__traits.hpp\n'}
+[0.231271] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__type_support.hpp\n'}
+[0.231291] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__builder.hpp\n'}
+[0.231311] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__struct.hpp\n'}
+[0.231332] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__traits.hpp\n'}
+[0.231353] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__type_support.hpp\n'}
+[0.231373] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__builder.hpp\n'}
+[0.231393] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__struct.hpp\n'}
+[0.231413] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__traits.hpp\n'}
+[0.231434] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__type_support.hpp\n'}
+[0.231454] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__builder.hpp\n'}
+[0.231474] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__struct.hpp\n'}
+[0.231494] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__traits.hpp\n'}
+[0.231515] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__type_support.hpp\n'}
+[0.231536] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__builder.hpp\n'}
+[0.231557] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__struct.hpp\n'}
+[0.231586] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__traits.hpp\n'}
+[0.231628] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__type_support.hpp\n'}
+[0.231649] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__builder.hpp\n'}
+[0.231679] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__struct.hpp\n'}
+[0.231699] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__traits.hpp\n'}
+[0.231718] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__type_support.hpp\n'}
+[0.231739] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__builder.hpp\n'}
+[0.231760] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__struct.hpp\n'}
+[0.231792] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__traits.hpp\n'}
+[0.231812] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__type_support.hpp\n'}
+[0.231833] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__builder.hpp\n'}
+[0.231853] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__struct.hpp\n'}
+[0.231873] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__traits.hpp\n'}
+[0.231894] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__type_support.hpp\n'}
+[0.231914] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__builder.hpp\n'}
+[0.231934] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__struct.hpp\n'}
+[0.231954] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__traits.hpp\n'}
+[0.231975] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__type_support.hpp\n'}
+[0.231996] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__builder.hpp\n'}
+[0.232016] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__struct.hpp\n'}
+[0.232036] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__traits.hpp\n'}
+[0.232057] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__type_support.hpp\n'}
+[0.232077] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__builder.hpp\n'}
+[0.232114] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__struct.hpp\n'}
+[0.232134] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__traits.hpp\n'}
+[0.232154] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__type_support.hpp\n'}
+[0.232175] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__builder.hpp\n'}
+[0.232195] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__struct.hpp\n'}
+[0.232215] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__traits.hpp\n'}
+[0.232235] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__type_support.hpp\n'}
+[0.232255] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__builder.hpp\n'}
+[0.232274] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__struct.hpp\n'}
+[0.232315] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__traits.hpp\n'}
+[0.232334] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__type_support.hpp\n'}
+[0.232354] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__builder.hpp\n'}
+[0.232374] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__struct.hpp\n'}
+[0.232394] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__traits.hpp\n'}
+[0.232414] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__type_support.hpp\n'}
+[0.232434] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__builder.hpp\n'}
+[0.232455] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__struct.hpp\n'}
+[0.232476] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__traits.hpp\n'}
+[0.232496] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__type_support.hpp\n'}
+[0.232517] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__builder.hpp\n'}
+[0.232537] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__struct.hpp\n'}
+[0.232557] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__traits.hpp\n'}
+[0.232585] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__type_support.hpp\n'}
+[0.232606] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__builder.hpp\n'}
+[0.232626] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__struct.hpp\n'}
+[0.232647] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__traits.hpp\n'}
+[0.232667] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__type_support.hpp\n'}
+[0.232687] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__builder.hpp\n'}
+[0.232707] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__struct.hpp\n'}
+[0.232728] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__traits.hpp\n'}
+[0.232779] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__type_support.hpp\n'}
+[0.232804] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__builder.hpp\n'}
+[0.232826] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__struct.hpp\n'}
+[0.232848] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__traits.hpp\n'}
+[0.232869] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__type_support.hpp\n'}
+[0.232889] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__builder.hpp\n'}
+[0.232910] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__struct.hpp\n'}
+[0.232930] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__traits.hpp\n'}
+[0.232951] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__type_support.hpp\n'}
+[0.232985] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__builder.hpp\n'}
+[0.233005] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__struct.hpp\n'}
+[0.233036] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__traits.hpp\n'}
+[0.233057] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__type_support.hpp\n'}
+[0.233078] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__builder.hpp\n'}
+[0.233099] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__struct.hpp\n'}
+[0.233130] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__traits.hpp\n'}
+[0.233150] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__type_support.hpp\n'}
+[0.233171] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__builder.hpp\n'}
+[0.233192] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__struct.hpp\n'}
+[0.233213] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__traits.hpp\n'}
+[0.233234] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__type_support.hpp\n'}
+[0.233270] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__builder.hpp\n'}
+[0.233291] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__struct.hpp\n'}
+[0.233319] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__traits.hpp\n'}
+[0.233339] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__type_support.hpp\n'}
+[0.233360] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__builder.hpp\n'}
+[0.233394] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__struct.hpp\n'}
+[0.233416] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__traits.hpp\n'}
+[0.233453] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__type_support.hpp\n'}
+[0.233475] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__builder.hpp\n'}
+[0.233506] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__struct.hpp\n'}
+[0.233538] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__traits.hpp\n'}
+[0.233569] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__type_support.hpp\n'}
+[0.233599] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__builder.hpp\n'}
+[0.233630] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__struct.hpp\n'}
+[0.233666] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__traits.hpp\n'}
+[0.233701] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__type_support.hpp\n'}
+[0.233738] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__builder.hpp\n'}
+[0.233774] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__struct.hpp\n'}
+[0.233811] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__traits.hpp\n'}
+[0.233848] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__type_support.hpp\n'}
+[0.233905] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__builder.hpp\n'}
+[0.233949] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__struct.hpp\n'}
+[0.233981] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__traits.hpp\n'}
+[0.234013] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__type_support.hpp\n'}
+[0.234046] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__builder.hpp\n'}
+[0.234078] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__struct.hpp\n'}
+[0.234106] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__traits.hpp\n'}
+[0.234135] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__type_support.hpp\n'}
+[0.234166] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__builder.hpp\n'}
+[0.234201] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__struct.hpp\n'}
+[0.234236] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__traits.hpp\n'}
+[0.234271] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__type_support.hpp\n'}
+[0.234306] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__builder.hpp\n'}
+[0.234341] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__struct.hpp\n'}
+[0.234377] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__traits.hpp\n'}
+[0.234413] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__type_support.hpp\n'}
+[0.234447] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/dexterous_hand_pose.hpp\n'}
+[0.234482] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/dual_cart_command.hpp\n'}
+[0.234517] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/grasp_pose.hpp\n'}
+[0.234555] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/grasp_poses.hpp\n'}
+[0.234590] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/gripper_command.hpp\n'}
+[0.234628] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ground_ball_detection.hpp\n'}
+[0.234663] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/ground_ball_detections.hpp\n'}
+[0.234718] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/image_feature_matching.hpp\n'}
+[0.234760] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/joint_command.hpp\n'}
+[0.234791] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/joint_state.hpp\n'}
+[0.234822] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motion_status_report.hpp\n'}
+[0.234853] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motor_cmd.hpp\n'}
+[0.234883] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motor_status.hpp\n'}
+[0.234913] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/motor_status_array.hpp\n'}
+[0.234943] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/person_info.hpp\n'}
+[0.234974] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/person_infos.hpp\n'}
+[0.235009] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/point3_d.hpp\n'}
+[0.235044] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/point3_d_stamped.hpp\n'}
+[0.235080] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.235115] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_define.hpp\n'}
+[0.235150] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_intention_request.hpp\n'}
+[0.235184] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_intention_response.hpp\n'}
+[0.235219] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_param.hpp\n'}
+[0.235254] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_request_man.hpp\n'}
+[0.235295] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_request_nav.hpp\n'}
+[0.235329] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_response_man.hpp\n'}
+[0.235363] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/task_response_nav.hpp\n'}
+[0.235398] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/vlm_command.hpp\n'}
+[0.236182] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236254] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236288] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236311] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236344] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236366] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236395] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236425] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236456] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236488] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236525] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236561] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236597] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236634] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236671] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236707] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236744] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236780] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236823] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236859] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236891] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236928] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236963] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.236999] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237035] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237072] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237108] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237148] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237185] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237222] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237258] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237290] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237327] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237364] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237399] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237436] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237473] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237530] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237569] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237600] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237631] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237660] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237690] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237725] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237761] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237798] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.237833] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.238254] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__rosidl_typesupport_introspection_c.h\n'}
+[0.238316] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__rosidl_typesupport_introspection_c.h\n'}
+[0.238350] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__rosidl_typesupport_introspection_c.h\n'}
+[0.238373] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__rosidl_typesupport_introspection_c.h\n'}
+[0.238408] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__rosidl_typesupport_introspection_c.h\n'}
+[0.238429] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__rosidl_typesupport_introspection_c.h\n'}
+[0.238457] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__rosidl_typesupport_introspection_c.h\n'}
+[0.238488] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__rosidl_typesupport_introspection_c.h\n'}
+[0.238518] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__rosidl_typesupport_introspection_c.h\n'}
+[0.238546] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__rosidl_typesupport_introspection_c.h\n'}
+[0.238582] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__rosidl_typesupport_introspection_c.h\n'}
+[0.238618] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__rosidl_typesupport_introspection_c.h\n'}
+[0.238653] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__rosidl_typesupport_introspection_c.h\n'}
+[0.238691] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__rosidl_typesupport_introspection_c.h\n'}
+[0.238728] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__rosidl_typesupport_introspection_c.h\n'}
+[0.238765] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__rosidl_typesupport_introspection_c.h\n'}
+[0.238801] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__rosidl_typesupport_introspection_c.h\n'}
+[0.238838] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__rosidl_typesupport_introspection_c.h\n'}
+[0.238896] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__rosidl_typesupport_introspection_c.h\n'}
+[0.238927] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__rosidl_typesupport_introspection_c.h\n'}
+[0.238957] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__rosidl_typesupport_introspection_c.h\n'}
+[0.238988] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__rosidl_typesupport_introspection_c.h\n'}
+[0.239017] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__rosidl_typesupport_introspection_c.h\n'}
+[0.239053] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__rosidl_typesupport_introspection_c.h\n'}
+[0.239088] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__rosidl_typesupport_introspection_c.h\n'}
+[0.239124] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__rosidl_typesupport_introspection_c.h\n'}
+[0.239160] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__rosidl_typesupport_introspection_c.h\n'}
+[0.239196] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__rosidl_typesupport_introspection_c.h\n'}
+[0.239232] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__rosidl_typesupport_introspection_c.h\n'}
+[0.239286] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__rosidl_typesupport_introspection_c.h\n'}
+[0.239317] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__rosidl_typesupport_introspection_c.h\n'}
+[0.239348] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__rosidl_typesupport_introspection_c.h\n'}
+[0.239378] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__rosidl_typesupport_introspection_c.h\n'}
+[0.239411] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__rosidl_typesupport_introspection_c.h\n'}
+[0.239447] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__rosidl_typesupport_introspection_c.h\n'}
+[0.239483] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__rosidl_typesupport_introspection_c.h\n'}
+[0.239520] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__rosidl_typesupport_introspection_c.h\n'}
+[0.239555] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__rosidl_typesupport_introspection_c.h\n'}
+[0.239592] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__rosidl_typesupport_introspection_c.h\n'}
+[0.239628] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__rosidl_typesupport_introspection_c.h\n'}
+[0.239664] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__rosidl_typesupport_introspection_c.h\n'}
+[0.239721] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__rosidl_typesupport_introspection_c.h\n'}
+[0.239753] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__rosidl_typesupport_introspection_c.h\n'}
+[0.239786] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__rosidl_typesupport_introspection_c.h\n'}
+[0.239814] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__rosidl_typesupport_introspection_c.h\n'}
+[0.239846] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__rosidl_typesupport_introspection_c.h\n'}
+[0.239881] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.240299] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240361] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_cmd_type__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240395] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/actuator_param__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240417] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240447] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arm_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240477] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/arx_joint__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240508] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball2_d_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240537] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_predictions_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240571] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_receive_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240607] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ball_trajectory_points__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240643] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/bounding2_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240679] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/camera_detection_balls__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240715] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cameras_dets_balls__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240754] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/cart_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240795] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/chassis_velocity_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240828] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240861] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/control_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240897] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240932] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/custom_detection_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.240968] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dexterous_hand_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241004] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/dual_cart_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241040] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241075] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/grasp_poses__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241110] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/gripper_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241167] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241206] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/ground_ball_detections__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241238] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/image_feature_matching__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241269] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241296] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/joint_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241327] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motion_status_report__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241362] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241398] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241437] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/motor_status_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241472] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241506] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/person_infos__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241543] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241578] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/point3_d_stamped__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241616] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_define__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241650] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_request__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241709] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_intention_response__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241740] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_param__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241770] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_man__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241802] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_request_nav__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241833] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_man__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241869] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/task_response_nav__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241900] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/include/interface/interface/msg/detail/vlm_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.241965] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/pythonpath.sh\n'}
+[0.242020] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/pythonpath.dsv\n'}
+[0.242148] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.242189] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.242224] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.242261] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.242993] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/__init__.py\n'}
+[0.243034] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/_interface_s.ep.rosidl_typesupport_c.c\n'}
+[0.243073] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/_interface_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.243110] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/_interface_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.243147] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.243185] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.243225] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.243262] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/libinterface__rosidl_generator_py.so\n'}
+[0.243300] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/__init__.py\n'}
+[0.243359] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_actuator_cmd.py\n'}
+[0.243400] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_actuator_cmd_s.c\n'}
+[0.243442] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_actuator_cmd_type.py\n'}
+[0.243473] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_actuator_cmd_type_s.c\n'}
+[0.243504] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_actuator_param.py\n'}
+[0.243535] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_actuator_param_s.c\n'}
+[0.243567] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_arm_mode.py\n'}
+[0.243597] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_arm_mode_s.c\n'}
+[0.243626] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_arm_status.py\n'}
+[0.243660] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_arm_status_s.c\n'}
+[0.243695] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_arx_joint.py\n'}
+[0.243731] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_arx_joint_s.c\n'}
+[0.243767] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball2_d_info.py\n'}
+[0.243804] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball2_d_info_s.c\n'}
+[0.243841] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball_predictions_info.py\n'}
+[0.243877] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball_predictions_info_s.c\n'}
+[0.243913] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball_receive_point.py\n'}
+[0.243948] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball_receive_point_s.c\n'}
+[0.243984] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball_trajectory_points.py\n'}
+[0.244019] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ball_trajectory_points_s.c\n'}
+[0.244055] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_bounding2_d.py\n'}
+[0.244090] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_bounding2_d_s.c\n'}
+[0.244147] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_camera_detection_balls.py\n'}
+[0.244185] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_camera_detection_balls_s.c\n'}
+[0.244216] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_cameras_dets_balls.py\n'}
+[0.244248] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_cameras_dets_balls_s.c\n'}
+[0.244280] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_cart_command.py\n'}
+[0.244310] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_cart_command_s.c\n'}
+[0.244342] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_chassis_velocity_cmd.py\n'}
+[0.244373] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_chassis_velocity_cmd_s.c\n'}
+[0.244410] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_control_command.py\n'}
+[0.244444] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_control_command_s.c\n'}
+[0.244479] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_control_mode.py\n'}
+[0.244514] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_control_mode_s.c\n'}
+[0.244550] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_custom_detection.py\n'}
+[0.244587] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_custom_detection_array.py\n'}
+[0.244622] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_custom_detection_array_s.c\n'}
+[0.244657] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_custom_detection_s.c\n'}
+[0.244692] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_dexterous_hand_pose.py\n'}
+[0.244727] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_dexterous_hand_pose_s.c\n'}
+[0.244785] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_dual_cart_command.py\n'}
+[0.244818] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_dual_cart_command_s.c\n'}
+[0.244850] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_grasp_pose.py\n'}
+[0.244882] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_grasp_pose_s.c\n'}
+[0.244912] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_grasp_poses.py\n'}
+[0.244942] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_grasp_poses_s.c\n'}
+[0.244975] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_gripper_command.py\n'}
+[0.245010] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_gripper_command_s.c\n'}
+[0.245046] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ground_ball_detection.py\n'}
+[0.245081] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ground_ball_detection_s.c\n'}
+[0.245116] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ground_ball_detections.py\n'}
+[0.245151] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_ground_ball_detections_s.c\n'}
+[0.245186] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_image_feature_matching.py\n'}
+[0.245223] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_image_feature_matching_s.c\n'}
+[0.245271] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_joint_command.py\n'}
+[0.245329] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_joint_command_s.c\n'}
+[0.245365] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_joint_state.py\n'}
+[0.245387] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_joint_state_s.c\n'}
+[0.245418] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motion_status_report.py\n'}
+[0.245444] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motion_status_report_s.c\n'}
+[0.245472] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motor_cmd.py\n'}
+[0.245507] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motor_cmd_s.c\n'}
+[0.245543] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motor_status.py\n'}
+[0.245580] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motor_status_array.py\n'}
+[0.245613] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motor_status_array_s.c\n'}
+[0.245649] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_motor_status_s.c\n'}
+[0.245684] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_person_info.py\n'}
+[0.245719] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_person_info_s.c\n'}
+[0.245755] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_person_infos.py\n'}
+[0.245792] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_person_infos_s.c\n'}
+[0.245827] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_point3_d.py\n'}
+[0.245862] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_point3_d_s.c\n'}
+[0.245899] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_point3_d_stamped.py\n'}
+[0.245934] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_point3_d_stamped_s.c\n'}
+[0.245970] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_define.py\n'}
+[0.246005] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_define_s.c\n'}
+[0.246053] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_intention_request.py\n'}
+[0.246084] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_intention_request_s.c\n'}
+[0.246114] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_intention_response.py\n'}
+[0.246146] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_intention_response_s.c\n'}
+[0.246182] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_param.py\n'}
+[0.246217] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_param_s.c\n'}
+[0.246252] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_request_man.py\n'}
+[0.246288] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_request_man_s.c\n'}
+[0.246323] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_request_nav.py\n'}
+[0.246358] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_request_nav_s.c\n'}
+[0.246393] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_response_man.py\n'}
+[0.246446] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_response_man_s.c\n'}
+[0.246474] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_response_nav.py\n'}
+[0.246504] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_task_response_nav_s.c\n'}
+[0.246537] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_vlm_command.py\n'}
+[0.246568] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg/_vlm_command_s.c\n'}
+[0.246688] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.246792] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.246888] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.246958] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ArmStatus.idl\n'}
+[0.247017] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ArxJoint.idl\n'}
+[0.247070] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/Bounding2D.idl\n'}
+[0.247122] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CartCommand.idl\n'}
+[0.247173] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/DualCartCommand.idl\n'}
+[0.247223] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CustomDetection.idl\n'}
+[0.247275] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CustomDetectionArray.idl\n'}
+[0.247326] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GripperCommand.idl\n'}
+[0.247376] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/JointCommand.idl\n'}
+[0.247426] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/VlmCommand.idl\n'}
+[0.247476] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskDefine.idl\n'}
+[0.247526] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskParam.idl\n'}
+[0.247578] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskIntentionRequest.idl\n'}
+[0.247630] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskIntentionResponse.idl\n'}
+[0.247680] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskRequestNav.idl\n'}
+[0.247730] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskResponseNav.idl\n'}
+[0.247781] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskRequestMan.idl\n'}
+[0.247832] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskResponseMan.idl\n'}
+[0.247881] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GraspPoses.idl\n'}
+[0.247931] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GraspPose.idl\n'}
+[0.247983] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ArmMode.idl\n'}
+[0.248031] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/DexterousHandPose.idl\n'}
+[0.248079] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/JointState.idl\n'}
+[0.248129] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ImageFeatureMatching.idl\n'}
+[0.248180] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CameraDetectionBalls.idl\n'}
+[0.248230] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CamerasDetsBalls.idl\n'}
+[0.248280] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/Ball2DInfo.idl\n'}
+[0.248331] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/Point3D.idl\n'}
+[0.248380] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/Point3DStamped.idl\n'}
+[0.248430] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/BallReceivePoint.idl\n'}
+[0.248480] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/BallTrajectoryPoints.idl\n'}
+[0.248530] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/BallPredictionsInfo.idl\n'}
+[0.248579] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GroundBallDetection.idl\n'}
+[0.248629] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GroundBallDetections.idl\n'}
+[0.248678] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/PersonInfo.idl\n'}
+[0.248727] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/PersonInfos.idl\n'}
+[0.248778] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/MotorStatus.idl\n'}
+[0.248828] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/MotorStatusArray.idl\n'}
+[0.248877] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ControlMode.idl\n'}
+[0.248926] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ActuatorCmdType.idl\n'}
+[0.248977] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ChassisVelocityCmd.idl\n'}
+[0.249049] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/MotorCmd.idl\n'}
+[0.249083] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ActuatorParam.idl\n'}
+[0.249125] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ActuatorCmd.idl\n'}
+[0.249174] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ControlCommand.idl\n'}
+[0.249224] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/MotionStatusReport.idl\n'}
+[0.249275] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ArmStatus.msg\n'}
+[0.249323] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ArxJoint.msg\n'}
+[0.249370] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/Bounding2D.msg\n'}
+[0.249417] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CartCommand.msg\n'}
+[0.249463] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/DualCartCommand.msg\n'}
+[0.249510] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CustomDetection.msg\n'}
+[0.249558] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/CustomDetectionArray.msg\n'}
+[0.249606] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GripperCommand.msg\n'}
+[0.249653] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/JointCommand.msg\n'}
+[0.249700] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/VlmCommand.msg\n'}
+[0.249745] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskDefine.msg\n'}
+[0.249793] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskParam.msg\n'}
+[0.249845] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskIntentionRequest.msg\n'}
+[0.249893] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskIntentionResponse.msg\n'}
+[0.249936] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskRequestNav.msg\n'}
+[0.249981] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskResponseNav.msg\n'}
+[0.250026] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskRequestMan.msg\n'}
+[0.250072] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/TaskResponseMan.msg\n'}
+[0.250117] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GraspPoses.msg\n'}
+[0.250162] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/GraspPose.msg\n'}
+[0.250208] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/ArmMode.msg\n'}
+[0.250255] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/DexterousHandPose.msg\n'}
+[0.250301] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/msg/JointState.msg\n'}
+[0.250352] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/ImageFeatureMatching.msg\n'}
+[0.250401] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/CameraDetectionBalls.msg\n'}
+[0.250450] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/CamerasDetsBalls.msg\n'}
+[0.250501] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/Ball2DInfo.msg\n'}
+[0.250550] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/Point3D.msg\n'}
+[0.250599] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/Point3DStamped.msg\n'}
+[0.250646] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/BallReceivePoint.msg\n'}
+[0.250695] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/BallTrajectoryPoints.msg\n'}
+[0.250742] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/BallPredictionsInfo.msg\n'}
+[0.250790] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/GroundBallDetection.msg\n'}
+[0.250838] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/GroundBallDetections.msg\n'}
+[0.250890] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/PersonInfo.msg\n'}
+[0.250938] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/perception/PersonInfos.msg\n'}
+[0.250982] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/MotorStatus.msg\n'}
+[0.251030] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/MotorStatusArray.msg\n'}
+[0.251076] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/ControlMode.msg\n'}
+[0.251123] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/ActuatorCmdType.msg\n'}
+[0.251170] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/ChassisVelocityCmd.msg\n'}
+[0.251218] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/MotorCmd.msg\n'}
+[0.251266] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/ActuatorParam.msg\n'}
+[0.251317] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/ActuatorCmd.msg\n'}
+[0.251364] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/ControlCommand.msg\n'}
+[0.251412] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/motion_chs/MotionStatusReport.msg\n'}
+[0.251473] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/ament_index/resource_index/package_run_dependencies/interface\n'}
+[0.251530] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/ament_index/resource_index/parent_prefix_path/interface\n'}
+[0.251587] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/ament_prefix_path.sh\n'}
+[0.251638] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/ament_prefix_path.dsv\n'}
+[0.251690] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/path.sh\n'}
+[0.251739] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/environment/path.dsv\n'}
+[0.251791] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/local_setup.bash\n'}
+[0.251842] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/local_setup.sh\n'}
+[0.251890] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/local_setup.zsh\n'}
+[0.251943] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/local_setup.dsv\n'}
+[0.251980] (interface) StdoutLine: {'line': b'-- Symlinking: /home/sti/chingmu_ws/install/interface/share/interface/package.dsv\n'}
+[0.257314] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/ament_index/resource_index/packages/interface\n'}
+[0.257385] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/rosidl_cmake-extras.cmake\n'}
+[0.257415] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.257441] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.257472] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.257512] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.257542] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.257594] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.257632] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interfaceConfig.cmake\n'}
+[0.257677] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interfaceConfig-version.cmake\n'}
+[0.257730] (interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/sti/chingmu_ws/install/interface/share/interface/package.xml\n'}
+[0.257901] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_generator_c.so\n'}
+[0.258148] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_typesupport_fastrtps_c.so\n'}
+[0.258467] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.258524] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_typesupport_introspection_c.so\n'}
+[0.258576] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_typesupport_c.so\n'}
+[0.258715] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_typesupport_introspection_cpp.so\n'}
+[0.258787] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_typesupport_cpp.so\n'}
+[0.276353] (interface) StdoutLine: {'line': b"Listing '/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface'...\n"}
+[0.276405] (interface) StdoutLine: {'line': b"Listing '/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages/interface/msg'...\n"}
+[0.278508] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/lib/libinterface__rosidl_generator_py.so\n'}
+[0.278605] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_generator_cExport.cmake\n'}
+[0.278633] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.278659] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.278682] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.278705] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_generator_cppExport.cmake\n'}
+[0.278743] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.278763] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.278983] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.279013] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.279037] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_cExport.cmake\n'}
+[0.279060] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.279081] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.279102] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.279123] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_cppExport.cmake\n'}
+[0.279144] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/interface__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.279164] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_generator_pyExport.cmake\n'}
+[0.279184] (interface) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/interface/share/interface/cmake/export_interface__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.280092] (interface) CommandEnded: {'returncode': 0}
+[0.292494] (interface) JobEnded: {'identifier': 'interface', 'rc': 0}
+[0.292814] (tennis_truth_bridge) JobStarted: {'identifier': 'tennis_truth_bridge'}
+[0.297561] (tennis_truth_bridge) JobProgress: {'identifier': 'tennis_truth_bridge', 'progress': 'cmake'}
+[0.298453] (tennis_truth_bridge) JobProgress: {'identifier': 'tennis_truth_bridge', 'progress': 'build'}
+[0.298486] (tennis_truth_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sti/chingmu_ws/build/tennis_truth_bridge', '--', '-j24', '-l24'], 'cwd': '/home/sti/chingmu_ws/build/tennis_truth_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/sti'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2812'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2782,unix/sti:/tmp/.ICE-unix/2782'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b898a99f_7af8_49a8_97db_891dadebb247'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.16YYL3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/tennis_truth_bridge'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface')]), 'shell': False}
+[0.300152] (-) TimerEvent: {}
+[0.321498] (tennis_truth_bridge) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fake_mocap_source_node\x1b[0m\n'}
+[0.324256] (tennis_truth_bridge) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mocap_to_ball_predictions_node\x1b[0m\n'}
+[0.333007] (tennis_truth_bridge) StdoutLine: {'line': b'[ 50%] Built target fake_mocap_source_node\n'}
+[0.335098] (tennis_truth_bridge) StdoutLine: {'line': b'[100%] Built target mocap_to_ball_predictions_node\n'}
+[0.342397] (tennis_truth_bridge) CommandEnded: {'returncode': 0}
+[0.342676] (tennis_truth_bridge) JobProgress: {'identifier': 'tennis_truth_bridge', 'progress': 'install'}
+[0.342864] (tennis_truth_bridge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sti/chingmu_ws/build/tennis_truth_bridge'], 'cwd': '/home/sti/chingmu_ws/build/tennis_truth_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'sti'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64'), ('HOME', '/home/sti'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/sti'), ('DESKTOP_SESSION', 'ubuntu'), ('CUDAHOSTCXX', '/usr/bin/g++'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2812'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/sti/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'sti'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sti'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sti/miniconda3/condabin:/opt/ros/humble/bin:/home/sti/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/sti/mujoco/mujoco-3.3.4/bin'), ('SESSION_MANAGER', 'local/sti:@/tmp/.ICE-unix/2782,unix/sti:/tmp/.ICE-unix/2782'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b898a99f_7af8_49a8_97db_891dadebb247'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.16YYL3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '20'), ('AMENT_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sti/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/sti/chingmu_ws/build/tennis_truth_bridge'), ('QT_QPA_PLATFORM', 'xcb'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sti/miniconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sti/chingmu_ws/install/interface')]), 'shell': False}
+[0.348408] (tennis_truth_bridge) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.348470] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node\n'}
+[0.348522] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/fake_mocap_source_node\n'}
+[0.348547] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch\n'}
+[0.348570] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch/fake_mocap_and_bridge.launch.yaml\n'}
+[0.348592] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch/mocap_to_ball_predictions.launch.yaml\n'}
+[0.348614] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/package_run_dependencies/tennis_truth_bridge\n'}
+[0.348635] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/parent_prefix_path/tennis_truth_bridge\n'}
+[0.348657] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.sh\n'}
+[0.348678] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.dsv\n'}
+[0.348708] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.sh\n'}
+[0.348752] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.dsv\n'}
+[0.348774] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.bash\n'}
+[0.348799] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.sh\n'}
+[0.348818] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.zsh\n'}
+[0.348837] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.dsv\n'}
+[0.348856] (tennis_truth_bridge) StdoutLine: {'line': b'-- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.dsv\n'}
+[0.348875] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/packages/tennis_truth_bridge\n'}
+[0.348899] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig.cmake\n'}
+[0.348920] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig-version.cmake\n'}
+[0.348939] (tennis_truth_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.xml\n'}
+[0.349769] (tennis_truth_bridge) CommandEnded: {'returncode': 0}
+[0.356328] (tennis_truth_bridge) JobEnded: {'identifier': 'tennis_truth_bridge', 'rc': 0}
+[0.356488] (-) EventReactorShutdown: {}

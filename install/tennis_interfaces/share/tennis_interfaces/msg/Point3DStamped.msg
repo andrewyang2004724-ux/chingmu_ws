@@ -1,0 +1,2 @@
+float64 t
+geometry_msgs/Point point

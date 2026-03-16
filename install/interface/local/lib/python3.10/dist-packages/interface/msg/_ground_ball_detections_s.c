@@ -1,0 +1,1 @@
+/home/sti/chingmu_ws/build/interface/rosidl_generator_py/interface/msg/_ground_ball_detections_s.c

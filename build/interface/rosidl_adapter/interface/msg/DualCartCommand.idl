@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface/msg/DualCartCommand.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "DualCartCommand.msg")
+    struct DualCartCommand {
+      std_msgs::msg::Header header;
+
+      sequence<geometry_msgs::msg::Pose> pose;
+
+      double duration;
+
+      double timestep;
+    };
+  };
+};

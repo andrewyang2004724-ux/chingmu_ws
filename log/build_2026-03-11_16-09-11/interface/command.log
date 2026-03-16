@@ -1,0 +1,6 @@
+Invoking command in '/home/sti/chingmu_ws/build/interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sti/chingmu_ws/interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sti/chingmu_ws/install/interface
+Invoked command in '/home/sti/chingmu_ws/build/interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sti/chingmu_ws/interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sti/chingmu_ws/install/interface
+Invoking command in '/home/sti/chingmu_ws/build/interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sti/chingmu_ws/build/interface -- -j24 -l24
+Invoked command in '/home/sti/chingmu_ws/build/interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sti/chingmu_ws/build/interface -- -j24 -l24
+Invoking command in '/home/sti/chingmu_ws/build/interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sti/chingmu_ws/build/interface
+Invoked command in '/home/sti/chingmu_ws/build/interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sti/chingmu_ws/build/interface

@@ -1,0 +1,27 @@
+[0.007s] Invoking command in '/home/sti/chingmu_ws/build/tennis_truth_bridge': AMENT_PREFIX_PATH=/home/sti/chingmu_ws/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sti/chingmu_ws/install/interface LD_LIBRARY_PATH=/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 PYTHONPATH=/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/sti/chingmu_ws/build/tennis_truth_bridge -- -j24 -l24
+[0.044s] [ 50%] Building CXX object CMakeFiles/mocap_to_ball_predictions_node.dir/src/mocap_to_ball_predictions_node.cpp.o
+[5.977s] [100%] Linking CXX executable mocap_to_ball_predictions_node
+[6.264s] [100%] Built target mocap_to_ball_predictions_node
+[6.273s] Invoked command in '/home/sti/chingmu_ws/build/tennis_truth_bridge' returned '0': AMENT_PREFIX_PATH=/home/sti/chingmu_ws/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sti/chingmu_ws/install/interface LD_LIBRARY_PATH=/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 PYTHONPATH=/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/sti/chingmu_ws/build/tennis_truth_bridge -- -j24 -l24
+[6.280s] Invoking command in '/home/sti/chingmu_ws/build/tennis_truth_bridge': AMENT_PREFIX_PATH=/home/sti/chingmu_ws/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sti/chingmu_ws/install/interface LD_LIBRARY_PATH=/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 PYTHONPATH=/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/sti/chingmu_ws/build/tennis_truth_bridge
+[6.283s] -- Install configuration: ""
+[6.283s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node
+[6.286s] -- Set runtime path of "/home/sti/chingmu_ws/install/tennis_truth_bridge/lib/tennis_truth_bridge/mocap_to_ball_predictions_node" to ""
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/launch/mocap_to_ball_predictions.launch.yaml
+[6.286s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/package_run_dependencies/tennis_truth_bridge
+[6.286s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/parent_prefix_path/tennis_truth_bridge
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.sh
+[6.286s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/ament_prefix_path.dsv
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.sh
+[6.286s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/environment/path.dsv
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.bash
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.sh
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.zsh
+[6.286s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/local_setup.dsv
+[6.286s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.dsv
+[6.287s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/ament_index/resource_index/packages/tennis_truth_bridge
+[6.287s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig.cmake
+[6.287s] -- Up-to-date: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/cmake/tennis_truth_bridgeConfig-version.cmake
+[6.287s] -- Installing: /home/sti/chingmu_ws/install/tennis_truth_bridge/share/tennis_truth_bridge/package.xml
+[6.287s] Invoked command in '/home/sti/chingmu_ws/build/tennis_truth_bridge' returned '0': AMENT_PREFIX_PATH=/home/sti/chingmu_ws/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sti/chingmu_ws/install/interface LD_LIBRARY_PATH=/home/sti/chingmu_ws/install/interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 PYTHONPATH=/home/sti/chingmu_ws/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/sti/chingmu_ws/build/tennis_truth_bridge
