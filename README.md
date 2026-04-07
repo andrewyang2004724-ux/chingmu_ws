@@ -276,6 +276,42 @@ ros2 run tennis_receiver_demo ball_predictions_listener_node --ros-args -p print
 - 或每次手动选择最新 id 作为桥接输入
 后续可做：自动追踪最新 id 并切换订阅（工程增强项）
 
+### 4) 部署步骤
+在机器人端：
+
+1.复制工作空间
+- # 从工作机复制整个chingmu_ws到机器人
+- scp -r ~/chingmu_ws user@robot_ip:~/
+
+2.安装依赖
+- sudo apt install python3-colcon-common-extensions
+
+3.配置网络
+# 设置相同的ROS_DOMAIN_ID
+export ROS_DOMAIN_ID=0
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+
+# 创建CycloneDDS配置文件 ~/cyclonedds.xml
+# <CycloneDDS>
+#   <Domain>
+#     <General>
+#       <NetworkInterfaceAddress>机器人IP</NetworkInterfaceAddress>
+#     </General>
+#   </Domain>
+# </CycloneDDS>
+
+export CYCLONEDDS_URI=file://$HOME/cyclonedds.xml
+
+4.运行端接收
+cd ~/chingmu_ws
+source /opt/ros/humble/setup.bash
+
+# Source必需的包
+source install/interface/share/interface/local_setup.bash
+source install/tennis_receiver_demo/share/tennis_receiver_demo/local_setup.bash
+
+# 启动接收
+ros2 launch tennis_receiver_demo listen_ball_predictions.launch.yaml
 ---
 
 ## 补充事项（后续扩展方向）
